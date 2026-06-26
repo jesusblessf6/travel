@@ -1,0 +1,2242 @@
+[
+  {
+    "name": "中科院新疆生地所自然博物馆",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "高新区（新市区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "现代农业科技示范园景区",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md + 伊犁.md"
+  },
+  {
+    "name": "乌什县别迭里烽燧长城国家文化公园（馆）",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "乌什县",
+    "source": "阿克苏补充.md"
+  },
+  {
+    "name": "肖尔布拉克西域酒文化博物馆",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "吐鲁番悦丰民宿文化创客基地",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "天池能源南露天煤矿矿山公园",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "准东开发区"
+  },
+  {
+    "name": "八路军驻新疆办事处纪念馆",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "BOBOZOO室内动物园",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "沙依巴克区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "紫苏丽人薰衣草产业创意园景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "中国工农红军西路军进疆纪念馆",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "伊宁愉群翁回族花儿民俗旅游区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "灯塔牧场知青文化旅游村",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "塔克拉玛干三五九旅文化旅游区",
+    "region": "兵团",
+    "location": "阿拉尔市",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "新疆亚洲大陆地理中心",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "沙依巴克区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "丝绸之路文化展示中心（昆仑之约）",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "一带一路地理标志文化博览园",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "经开区（头屯河区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "可可托海景区",
+    "level": "5A",
+    "region": "阿勒泰地区",
+    "location": "富蕴县",
+    "source": "伊犁.md + 文旅部5A + 手工补充"
+  },
+  {
+    "name": "哈密翼龙-雅丹大海道景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "哈密新雅艺术花园酒庄",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "唐布拉草原·百里画廊",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "尼勒克县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "百里画廊，免费，草原线条美"
+  },
+  {
+    "name": "天山大峡谷",
+    "level": "5A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县板房沟镇灯草沟村",
+    "source": "乌鲁木齐市.md + 文旅部5A + 手工补充"
+  },
+  {
+    "name": "新疆天山野生动物园",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "达坂城区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "沙地桑农业休闲观光旅游景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "八家户",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "五台古驿站特色小镇旅游景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "阿合奇农场",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "诗画克村田园综合体",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "安格里格镇克热雅哈得村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "沙雅县月牙湖沙漠越野基地",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "沙雅县",
+    "source": "阿克苏补充.md"
+  },
+  {
+    "name": "草原石人景区",
+    "level": "4A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "丝绸之路文化旅游城景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "土尔扈特民俗文化村",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "新葡王国际生态酒庄",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "塔克拉玛干沙漠公路",
+    "level": "非A级",
+    "region": "跨区域",
+    "location": "轮台-民丰",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "穿越中国最大沙漠"
+  },
+  {
+    "name": "新疆丝绸之路山地度假区",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "八一钢铁文化工业旅游景区",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "经开区（头屯河区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "乌鲁木齐文化中心",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "水磨沟区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "上一等级评定时间",
+    "level": "4A",
+    "region": "克州",
+    "location": "2010年1月",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "库车市林基路烈士纪念馆",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "库车市",
+    "source": "阿克苏补充.md"
+  },
+  {
+    "name": "解忧公主薰衣草园景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "大西沟中华福寿山景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "霍尔果斯中哈国际旅游区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "霍城县阿伊朵薰衣草文化旅游景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "汉家公主薰衣草园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "中俄老码头风情街",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "市奥布森生态林场",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "轮台县塔里木胡杨林公园",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "\"一带一路\"农博园景区",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "巴里坤高家湖湿地景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "交河驿·坎儿井源",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "吐鲁番高昌郡酒庄",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "小拐乡芳香植物园",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "生态休闲健身公园",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "慕士塔格冰川公园",
+    "level": "3A",
+    "region": "喀什地区",
+    "location": "塔什库尔干县"
+  },
+  {
+    "name": "驼铃梦坡沙漠公园",
+    "level": "4A",
+    "region": "兵团",
+    "location": "石河子市"
+  },
+  {
+    "name": "S101百里丹霞",
+    "level": "非A级",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐-独山子",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "S101省道，丹霞地貌一路相伴"
+  },
+  {
+    "name": "苜蓿台生态公园",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "新疆国际大巴扎",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "阿唛龙幻想乐园",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "经开区（头屯河区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "峡门子生态田园旅游景区",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "米东区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "神泉山生态文化旅游景区",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "米东区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "达勒特古城遗址",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "达勒特镇破城子村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "阿日夏特\"仙泉\"景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "哈日布呼镇",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "那达慕体育公园景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "孟克牧场东华路",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "520垂钓公园景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "查干屯格乡",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "锡伯民族博物院",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "西域天马文化园景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "兰干丝路农桑园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "新疆阿舍勒矿业景区",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "阿山鹿王文化苑",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "乌苏市九莲泉水景公园",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "霍拉山丝路古村",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "吐鲁番亿茂酒庄",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "托克逊玫瑰公园",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "克拉玛依博物馆景区",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "华兴生态旅游园",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "天山北麓葡萄酒博览园",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "天山神秘大峡谷",
+    "level": "4A",
+    "region": "阿克苏地区",
+    "location": "库车市"
+  },
+  {
+    "name": "苏巴什佛寺遗址",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "库车市"
+  },
+  {
+    "name": "克孜尔尕哈烽燧",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "拜城县"
+  },
+  {
+    "name": "月亮泊戈壁湿地",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "阿克苏市"
+  },
+  {
+    "name": "阿拉尔沙漠之门景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "阿拉尔市"
+  },
+  {
+    "name": "巴楚县托库孜萨来遗址",
+    "level": "3A",
+    "region": "喀什地区",
+    "location": "巴楚县"
+  },
+  {
+    "name": "S21沙漠公路",
+    "level": "非A级",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "穿越古尔班通古特沙漠的沙漠高速"
+  },
+  {
+    "name": "喀什百年老茶馆",
+    "level": "非A级",
+    "region": "喀什地区",
+    "location": "喀什市",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "古城深处文化体验，维族老人喝茶聊天"
+  },
+  {
+    "name": "二道桥大巴扎",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "新疆人民剧场",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "新疆边疆外贸博览园（边疆宾馆）",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "阿里翁白新村",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "青得里镇阿里翁白新村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "五棵树荷花池景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "茫丁乡",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "博格达尔村寨",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "博格达尔镇博格达尔村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "等级公告日期",
+    "level": "4A",
+    "region": "克州",
+    "location": "2011年9月",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "最近复核时间",
+    "level": "4A",
+    "region": "克州",
+    "location": "2022年7月",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "天山黑蜂庄园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "青河县塔克什肯口岸景区",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "北山森林公园景区",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "米兰古城遗址景区",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "乡都酒堡生态旅游景区",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "东归生态公园景区",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "库木塔格沙漠风景名胜区",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "坎儿井民俗园",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "吐鲁番博物馆",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "阿斯塔那古墓",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "盘吉尔怪石林景区",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "坎儿井传承区",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "吐鲁番台藏塔",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "郡王府影视城",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "北庭故城遗址",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "吉木萨尔县"
+  },
+  {
+    "name": "呼图壁世纪园",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "呼图壁县"
+  },
+  {
+    "name": "印象戈壁酒庄",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "沙雅县塔里木河湿地旅游景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "沙雅县"
+  },
+  {
+    "name": "阿拉尔睡胡杨景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "阿拉尔市"
+  },
+  {
+    "name": "吐尔根杏花沟",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "新源县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "漫山杏花，4月最佳"
+  },
+  {
+    "name": "霍城薰衣草田",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "霍城县",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "6月中下旬盛花期，大片紫海"
+  },
+  {
+    "name": "昭苏天马浴河",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "昭苏县",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "天马表演，场面壮观"
+  },
+  {
+    "name": "中巴友谊公路",
+    "level": "非A级",
+    "region": "喀什地区",
+    "location": "喀什-塔县",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "G314帕米尔高原段，雪山湖泊一路相伴"
+  },
+  {
+    "name": "安集海大峡谷",
+    "level": "非A级",
+    "region": "塔城地区",
+    "location": "乌苏市",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "大地上的调色盘，色彩斑斓的峡谷"
+  },
+  {
+    "name": "独山子大峡谷",
+    "level": "非A级",
+    "region": "克拉玛依市",
+    "location": "独山子区",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "天山雪水冲刷形成的峡谷"
+  },
+  {
+    "name": "班超纪念公园",
+    "level": "非A级",
+    "region": "喀什地区",
+    "location": "喀什市",
+    "source": "口碑",
+    "type": "人文",
+    "highlights": "盘橐城遗址旁，纪念班超"
+  },
+  {
+    "name": "木札尔特冰川",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "昭苏县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "夏塔古道尽头，直面冰川"
+  },
+  {
+    "name": "水磨沟公园",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "水磨沟区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "白水涧古镇",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "达坂城区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "燕景神木源",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "天山明月城",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "水磨沟区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "新疆维吾尔自治区科学技术馆",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "沙依巴克区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "乌鲁木齐市鲤鱼山公园",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "高新区（新市区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "阿拉山口市",
+    "level": "4A",
+    "region": "博尔塔拉州",
+    "location": "**阿拉山口边境旅游区**",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "博尔塔拉河旅游区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "博乐市",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "商业步行街",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "青得里大街与北京北路交叉口",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "芍药花基地",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "乌图布拉格镇介格得布拉格村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "冷水鱼公园",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "扎乡布热村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "沙雅县红柳湖湿地旅游度假区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "沙雅县",
+    "source": "阿克苏补充.md"
+  },
+  {
+    "name": "喀赞其民俗旅游区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "吉林台亲水旅游区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "吉木乃口岸景区",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "大盘美食城",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "巴音布鲁克景区",
+    "region": "巴音郭楞州",
+    "location": "和静县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "罗布人村寨景区",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "巴州博物馆",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "喀什香妃园景区",
+    "level": "4A",
+    "region": "喀什地区",
+    "location": "喀什市",
+    "source": "喀什.md"
+  },
+  {
+    "name": "哈密文创园景区",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "塔库坎儿井景区",
+    "level": "2A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "巴里坤古城景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "世界魔鬼城景区",
+    "region": "克拉玛依市",
+    "location": "乌尔禾区",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "天山托木尔景区",
+    "region": "阿克苏地区",
+    "location": "温宿县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "坎儿井乐园",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "火山红酒庄",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "零海拔酒庄",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "白杨河公园",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "南湖杏花村",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "亚当民俗村",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "开斯克尔村",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "克拉玛依河景区",
+    "level": "4A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "准东能源馆",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "准东开发区"
+  },
+  {
+    "name": "克孜尔石窟",
+    "level": "4A",
+    "region": "阿克苏地区",
+    "location": "拜城县"
+  },
+  {
+    "name": "温宿大峡谷",
+    "level": "4A",
+    "region": "阿克苏地区",
+    "location": "温宿县"
+  },
+  {
+    "name": "库车大馕城景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "库车市"
+  },
+  {
+    "name": "百年喀什馆",
+    "level": "3A",
+    "region": "喀什地区",
+    "location": "喀什市"
+  },
+  {
+    "name": "福乐智慧园",
+    "level": "2A",
+    "region": "喀什地区",
+    "location": "喀什市"
+  },
+  {
+    "name": "约特干故城",
+    "level": "4A",
+    "region": "和田地区",
+    "location": "和田县"
+  },
+  {
+    "name": "唐王城遗址",
+    "level": "3A",
+    "region": "兵团",
+    "location": "图木舒克市"
+  },
+  {
+    "name": "琼库什台村",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "特克斯县",
+    "source": "口碑",
+    "type": "自然+人文",
+    "highlights": "天山腹地哈萨克牧村，乌孙古道起点，小瑞士"
+  },
+  {
+    "name": "果子沟大桥",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "霍城县",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "新疆最美公路之一，斜拉桥与自然融为一体"
+  },
+  {
+    "name": "喀什大巴扎",
+    "level": "非A级",
+    "region": "喀什地区",
+    "location": "喀什市",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "中亚最大国际贸易市场之一"
+  },
+  {
+    "name": "慕士塔格峰",
+    "level": "非A级",
+    "region": "喀什地区",
+    "location": "塔什库尔干县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "冰山之父7546m，登山圣地"
+  },
+  {
+    "name": "乌鲁木齐市红山公园",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "水磨沟区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "西白杨沟（南山牧场）",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "东白杨沟风景区",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "乌鲁木齐市烈士陵园",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "乌鲁木齐市人民公园",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "沙依巴克区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "昌吉市人民公园",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "闲来小镇",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "水上乐园",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "雪岭鹰谷",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "乌鲁木齐县",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "天山公园",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "万亩海棠生态园",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "博乐市温泉路与西外环交口处西侧2公里",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "荷韵之乡",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "贝林哈日莫墩乡决肯村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "牧妃庄园",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "阿热勒托海牧场",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "营盘水乡",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "小营盘镇塔翁哈木尔阿德尔额村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "红叶酒庄",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "乌图布拉格镇桑津布拉格村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "博荷水乡",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "青得里镇克日木村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "巴音阿门景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "茫丁乡巴音阿门村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "平安敖包景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "茫丁乡",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "阿敦乔鲁景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "温泉县",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "哈夏草原景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "哈夏林场",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "新疆北鲵文化园",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "博格达尔镇",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "海棠驿站景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "查干屯格乡查干屯格村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "固定电话",
+    "level": "4A",
+    "region": "克州",
+    "location": "0908-5726328",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "咨询电话",
+    "level": "4A",
+    "region": "克州",
+    "location": "13899487586",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "评定文号",
+    "level": "4A",
+    "region": "克州",
+    "location": "新旅发[2011]79号",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "已转免费",
+    "level": "3A",
+    "region": "克州",
+    "location": "白沙山-白沙湖（2023年7月后免门票）",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "乌什县南孔儒学文化园",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "乌什县",
+    "source": "阿克苏补充.md"
+  },
+  {
+    "name": "赛里木湖景区",
+    "region": "博尔塔拉州",
+    "location": "博乐市",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "托乎拉苏景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "野核桃沟景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "库尔德宁",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "巩留县",
+    "source": "伊犁.md + 口碑"
+  },
+  {
+    "name": "乌伦古湖风景区",
+    "level": "4A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "裕民县巴尔鲁克旅游风景区",
+    "level": "4A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "八卦公园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "离街民俗旅游景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "可克达拉风情园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "桦林公园（沙里福汗公园）",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "可可苏里景区",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "额敏县滨河公园",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "沙湾温泉",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "博斯腾湖景区",
+    "region": "巴音郭楞州",
+    "location": "博湖县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "河畔燧梦生态园",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "红色达西景区",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "克尔古提景区",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "天塞酒庄",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "喀什古城景区",
+    "region": "喀什地区",
+    "location": "喀什市",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "金色年华度假村",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "哈密瓜园景区",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "巴里坤湖景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "伊吾胡杨景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "天山天池风景名胜区",
+    "region": "昌吉州",
+    "location": "阜康市",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "江布拉克景区",
+    "region": "昌吉州",
+    "location": "奇台县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "楼兰酒庄",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "火焰山大景区",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "葡萄乐园",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "车师酒庄",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "三个桥村",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "克一号井景区",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "荒漠绿洲生态园",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "新疆农业博览园",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "阜康市王母桃园",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "阜康市"
+  },
+  {
+    "name": "桦树园子湿地公园",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "库车王府",
+    "level": "4A",
+    "region": "阿克苏地区",
+    "location": "库车市"
+  },
+  {
+    "name": "刀郎部落景区",
+    "level": "4A",
+    "region": "阿克苏地区",
+    "location": "阿瓦提县"
+  },
+  {
+    "name": "柯坪县齐兰古城",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "柯坪县"
+  },
+  {
+    "name": "帕克勒克景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "阿克苏市"
+  },
+  {
+    "name": "高台民居",
+    "level": "3A",
+    "region": "喀什地区",
+    "location": "喀什市"
+  },
+  {
+    "name": "乌鲁瓦提风景区",
+    "level": "4A",
+    "region": "和田地区",
+    "location": "和田县"
+  },
+  {
+    "name": "无花果王景区",
+    "level": "3A",
+    "region": "和田地区",
+    "location": "和田县"
+  },
+  {
+    "name": "青格达湖旅游风景区",
+    "level": "4A",
+    "region": "兵团",
+    "location": "五家渠市"
+  },
+  {
+    "name": "睡胡杨谷景区",
+    "level": "4A",
+    "region": "兵团",
+    "location": "阿拉尔市"
+  },
+  {
+    "name": "阿吾斯奇景区",
+    "level": "3A",
+    "region": "兵团",
+    "location": "和布克赛尔县"
+  },
+  {
+    "name": "巴依木札景区",
+    "level": "3A",
+    "region": "兵团",
+    "location": "昭苏县"
+  },
+  {
+    "name": "恰甫其海",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "巩留县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "高山湖泊"
+  },
+  {
+    "name": "白哈巴村",
+    "level": "非A级",
+    "region": "阿勒泰地区",
+    "location": "哈巴河县",
+    "source": "口碑",
+    "type": "人文",
+    "highlights": "西北第一村，中哈边境，比禾木更原始"
+  },
+  {
+    "name": "阿禾公路",
+    "level": "非A级",
+    "region": "阿勒泰地区",
+    "location": "阿勒泰市",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "中国超美小众公路，串联森林草甸溪流"
+  },
+  {
+    "name": "独库公路",
+    "level": "非A级",
+    "region": "跨区域",
+    "location": "独山子-库车",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "一天看四季十里不同天，中国最美公路之一"
+  },
+  {
+    "name": "伊昭公路",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "伊宁-昭苏",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "小独库，穿越雪山森林草原，夏季开放数月"
+  },
+  {
+    "name": "盘龙古道",
+    "level": "非A级",
+    "region": "喀什地区",
+    "location": "塔什库尔干县",
+    "source": "口碑",
+    "type": "体验",
+    "highlights": "36km 600+发卡弯，网红公路"
+  },
+  {
+    "name": "夏尔希里",
+    "level": "非A级",
+    "region": "博尔塔拉州",
+    "location": "温泉县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "中哈边境秘境，300km²原始森林+高山草甸"
+  },
+  {
+    "name": "红光山景区",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "米东区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "新疆维吾尔自治区博物馆",
+    "level": "4A",
+    "region": "乌鲁木齐市",
+    "location": "沙依巴克区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "奇台县博物馆",
+    "level": "3A",
+    "region": "昌吉州",
+    "location": "奇台县"
+  },
+  {
+    "name": "喀什地区博物馆",
+    "level": "3A",
+    "region": "喀什地区",
+    "location": "喀什市"
+  },
+  {
+    "name": "乌鲁木齐市植物园",
+    "level": "3A",
+    "region": "乌鲁木齐市",
+    "location": "高新区（新市区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "燕儿窝风景区",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "天山区",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "乌鲁木齐市种苗场",
+    "level": "2A",
+    "region": "乌鲁木齐市",
+    "location": "高新区（新市区）",
+    "source": "乌鲁木齐市.md"
+  },
+  {
+    "name": "赛马场",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "南城区北京南路7公里处",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "红山嘴风景名胜区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "精河县",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "野鸭湖景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "查干屯格乡莫都停浩图呼尔村",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "博乐市",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "0",
+    "source": "博尔塔拉.md"
+  },
+  {
+    "name": "负责人",
+    "level": "4A",
+    "region": "克州",
+    "location": "尹\\*\\*\\*（13899487586）",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "联系人",
+    "level": "3A",
+    "region": "克州",
+    "location": "阿\\*\\*\\*（19999781216）",
+    "source": "克孜勒苏.md"
+  },
+  {
+    "name": "喀纳斯景区",
+    "region": "阿勒泰地区",
+    "location": "布尔津县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "巩乃斯景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "唐布拉景区",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "圣佑庙",
+    "level": "4A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "哈巴河县白桦林景区",
+    "level": "4A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "五彩滩景区",
+    "level": "4A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "果子沟景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "天鹅泉景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "塔里木景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "白石峰森林公园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "锦绣园",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "知青馆景区",
+    "level": "3A",
+    "region": "伊犁州",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "戈宝麻景区",
+    "level": "3A",
+    "region": "阿勒泰地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "鹿角湾旅游景区",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "托里县生态园",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "东大塘旅游景区",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "额敏县野果林景区",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "金沙滩景区",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "天鹅河景区",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "开都河景区",
+    "level": "4A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "铁门关景区",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "哈密市东天山景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "哈密王景区",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "哈密市文博院",
+    "level": "4A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "怪石山景区",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "伊吾县伊水园景区",
+    "level": "3A",
+    "region": "哈密市",
+    "location": "",
+    "source": "哈密.md"
+  },
+  {
+    "name": "葡萄沟景区",
+    "region": "吐鲁番市",
+    "location": "吐鲁番市",
+    "level": "5A",
+    "source": "吐鲁番.md + 文旅部5A + 手工补充"
+  },
+  {
+    "name": "那拉提旅游风景区",
+    "region": "伊犁州",
+    "location": "新源县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "金湖杨景区",
+    "region": "喀什地区",
+    "location": "泽普县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "白沙湖景区",
+    "region": "兵团",
+    "location": "哈巴河县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "帕米尔旅游区",
+    "region": "喀什地区",
+    "location": "塔什库尔干县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "喀拉峻景区",
+    "region": "伊犁州",
+    "location": "特克斯县",
+    "level": "5A",
+    "source": "文旅部5A + 手工补充"
+  },
+  {
+    "name": "火焰山景区",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "吐峪沟景区",
+    "level": "4A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "艾丁湖景区",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "苏公塔",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "火云谷景区",
+    "level": "3A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "红河谷",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "蒲昌村",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "鲁克沁文化小镇",
+    "level": "2A",
+    "region": "吐鲁番市",
+    "location": "",
+    "source": "吐鲁番.md"
+  },
+  {
+    "name": "黑油山景区",
+    "level": "4A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "克拉玛依市科技馆景区",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "文化街景区",
+    "level": "3A",
+    "region": "克拉玛依市",
+    "location": "克拉玛依区"
+  },
+  {
+    "name": "中华碧玉园景区",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "玛纳斯县"
+  },
+  {
+    "name": "千佛洞景区",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "吉木萨尔县"
+  },
+  {
+    "name": "玛纳斯国家湿地公园",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "玛纳斯县"
+  },
+  {
+    "name": "乌什县燕泉山景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "乌什县"
+  },
+  {
+    "name": "阿克苏国家湿地公园",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "阿克苏市"
+  },
+  {
+    "name": "阿克苏市多浪河景区",
+    "level": "3A",
+    "region": "阿克苏地区",
+    "location": "阿克苏市"
+  },
+  {
+    "name": "盘橐城遗址公园",
+    "level": "3A",
+    "region": "喀什地区",
+    "location": "喀什市"
+  },
+  {
+    "name": "核桃王景区",
+    "level": "3A",
+    "region": "和田地区",
+    "location": "和田县"
+  },
+  {
+    "name": "庙尔沟风景区",
+    "level": "4A",
+    "region": "兵团",
+    "location": "哈密市"
+  },
+  {
+    "name": "一万泉旅游景区",
+    "level": "4A",
+    "region": "兵团",
+    "location": "奇台县"
+  },
+  {
+    "name": "芍药谷景区",
+    "level": "3A",
+    "region": "兵团",
+    "location": "裕民县"
+  },
+  {
+    "name": "仙女湖",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "尼勒克县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "骑马上山，如仙境，水有九寨风格"
+  },
+  {
+    "name": "布隆沟",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "尼勒克县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "唐布拉附近小众秘境"
+  },
+  {
+    "name": "野狼谷",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "昭苏县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "伊昭公路旁小众景点"
+  },
+  {
+    "name": "禾木村",
+    "level": "非A级",
+    "region": "阿勒泰地区",
+    "location": "布尔津县",
+    "source": "口碑",
+    "type": "人文",
+    "highlights": "图瓦人村落，中国最美乡村，晨雾炊烟"
+  },
+  {
+    "name": "大海道",
+    "level": "非A级",
+    "region": "哈密市",
+    "location": "哈密-吐鲁番交界",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "戈壁雅丹，最原始最狂野的自驾线路，星空璀璨"
+  },
+  {
+    "name": "麻扎村",
+    "level": "非A级",
+    "region": "吐鲁番市",
+    "location": "吐鲁番市",
+    "source": "口碑",
+    "type": "人文",
+    "highlights": "火焰山脚下古老村落，黄土民居，宗教色彩"
+  },
+  {
+    "name": "滨河风景区",
+    "level": "3A",
+    "region": "博尔塔拉州",
+    "location": "精河县",
+    "source": "伊犁.md + 博尔塔拉.md"
+  },
+  {
+    "name": "托里生态园",
+    "level": "3A",
+    "region": "塔城地区",
+    "location": "",
+    "source": "伊犁.md"
+  },
+  {
+    "name": "康庄生态园",
+    "level": "3A",
+    "region": "巴音郭楞州",
+    "location": "",
+    "source": "巴音郭楞.md"
+  },
+  {
+    "name": "杜氏旅游景区",
+    "level": "4A",
+    "region": "昌吉州",
+    "location": "昌吉市"
+  },
+  {
+    "name": "恰西森林公园",
+    "level": "非A级",
+    "region": "伊犁州",
+    "location": "巩留县",
+    "source": "口碑",
+    "type": "自然",
+    "highlights": "原始草原天堂，山峦叠嶂溪流潺潺，免费"
+  }
+]

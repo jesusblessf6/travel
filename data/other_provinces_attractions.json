@@ -1,0 +1,8651 @@
+[
+  {
+    "name": "息烽集中营革命历史纪念馆",
+    "level": "4A",
+    "region": "贵州",
+    "location": "免费",
+    "source": "贵州全省A级名录 + 贵阳市 + 贵阳市"
+  },
+  {
+    "name": "三线文化创意小镇景区",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "山地户外运动示范公园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "AAA",
+    "source": "安龙县"
+  },
+  {
+    "name": "州安龙大秦金州农耕文化园景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "AAA",
+    "source": "安龙县"
+  },
+  {
+    "name": "六枝瀑布",
+    "level": null,
+    "region": "贵州",
+    "location": "六枝特区",
+    "source": "六盘水市 + 贵州全省A级名录"
+  },
+  {
+    "name": "水城猴场补那布依风情园景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "麻江马鞍山生态体育公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "赤水市国家赤水竹产业示范园区",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "镇宁高荡千年布依古寨旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "市平坝小河湾美丽乡村旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "紫云格凸河",
+    "level": "4A",
+    "region": "贵州",
+    "location": "安顺市",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "市西秀大西桥镇鲍家屯旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "顺市平坝黎阳航空小镇旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "顺市镇宁大寨布依风情旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "顺市经开三合苗寨风情旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "顺市普定水井陌上荷塘旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "顺市镇宁新苑十九孔桥旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "市紫云羊场红色文化园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "贵阳市南明区贵阳药用植物园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市南明区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "阳市修文黔贵六广温泉旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市双龙航空港经济区龙洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "义龙云屯生态体育公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "郎岱古镇",
+    "level": null,
+    "region": "贵州",
+    "location": "六枝特区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "水城县海坪街道办俄脚村转山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "红豆健康主题公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "江岜沙原生态苗族文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "丹寨石桥古法造纸文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "市碧江中南门历史文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "印江县龙津街道大圣墩映美湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "市德江枫香溪会议会址旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "仁怀茅台中国酒文化城",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "道真玉龙谷田园综合体",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "红花岗思达·遵义乐园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "贵阳市花溪区石门锦绣田园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市花溪区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "兴义市万峰林街道办万峰林景区",
+    "level": "5A",
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "四渡赤水纪念馆",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "彝族等少数民族文化景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "水城百果园文化旅游度假景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "水城天门传统古村落",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "梭戛生态博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "六枝特区",
+    "source": "六盘水A级景区 + 六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "水城县陡箐镇陡箐村猴儿关",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "盘县火腿非遗博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "贵州三线建设博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "-",
+    "source": "六盘水市"
+  },
+  {
+    "name": "盘州671三线文化主题园",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水市"
+  },
+  {
+    "name": "六枝记忆·三线文化产业园",
+    "level": null,
+    "region": "贵州",
+    "location": "六枝特区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "麻江县龙山镇共和村蓝梦谷景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "三穗颇洞农业体验园景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "石阡佛顶山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 铜仁市"
+  },
+  {
+    "name": "湄潭石家寨传统村落",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "务川仡佬文化旅游",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水石门乡村休闲谷",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "明十八先生墓",
+    "level": "4A",
+    "region": "贵州",
+    "location": "AAA",
+    "source": "安龙县"
+  },
+  {
+    "name": "安顺市紫云自治县格凸河风景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "西秀旧州生态文化旅游古镇",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区 + 贵州全省A级名录"
+  },
+  {
+    "name": "安顺市关岭永宁明清古镇景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "州省安顺市镇宁自治县双龙山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "贵阳市乌当乐湾国际温泉旅游区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "108元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市乌当保利国际温泉景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "128元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "区贵州省地质博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 贵阳市"
+  },
+  {
+    "name": "水银河大峡谷",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "北盘江大峡谷",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "兴义贵州龙地质公园博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "两江健康主题公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "铁艺文化公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "盘州\"盘县火腿\"非遗博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水市"
+  },
+  {
+    "name": "世界最长同路径山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水市"
+  },
+  {
+    "name": "丹寨万达旅游小镇景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "西江千户苗寨",
+    "level": "5A",
+    "region": "贵州",
+    "location": "黔东南州",
+    "source": "已知数据 + 黔东南A级景区"
+  },
+  {
+    "name": "台江施洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "茅坪木商古镇",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "台江世外桃源交宫旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "台江艺术之乡反排景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "锦屏龙池多彩田园景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "台江红阳万亩草场景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黔东南大峡谷",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "剑河华润希望小镇景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "道真民族体育公园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "余庆敖溪土司古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀合马羊肉小镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "桐梓官仓农旅养生",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水女红军纪念馆",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水土河荷塘苗乡",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "四渡赤水纪念地",
+    "level": "4A",
+    "region": "贵州",
+    "location": "遵义市"
+  },
+  {
+    "name": "岭古生物化石群旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "天龙屯堡",
+    "level": "4A",
+    "region": "贵州",
+    "location": "安顺市",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市普定猫洞阿龙谷旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市关岭顶云纪念园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市镇宁红旗湖公园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "镇宁布自治县环翠街道红旗湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "岭黄果树奇遇岭旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市镇宁马鞍山红色旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "市镇宁自治县丁旗街道马鞍山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "岭上甲布依古寨旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "贵安云漫湖休闲旅游景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "30元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市修文阳明文化园旅游景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "60元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "开阳南江大峡谷",
+    "level": "4A",
+    "region": "贵州",
+    "location": "旺季78元/淡季70元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "修文野生动物园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "120元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市花溪板桥艺术村",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市花溪区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市息烽县南山",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市息烽县",
+    "source": "贵阳市"
+  },
+  {
+    "name": "黔灵山公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 贵阳市 + 黔东南A级景区"
+  },
+  {
+    "name": "马岭河峡谷",
+    "level": "4A",
+    "region": "贵州",
+    "location": "黔西南州",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "三线建设博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "盘州乌蒙大草原",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水市 + 贵州全省A级名录"
+  },
+  {
+    "name": "深河桥抗战遗址",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "盘州妥乐古银杏景区",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "贵州初好农业园景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "水城春康养旅游度假区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "钟山月照养生谷景区",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "三线文化主题园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "水城区北盘江畔桃花源景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "水城龙头山康养旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "三线文化产业园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "黎平肇兴侗文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "从江高华瑶浴谷景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "剑河仰阿莎文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "麻江同龢状元府景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "凯里苗侗风情园景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "九丰农业博览园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市沿河乌江黎芝峡旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市德江五彩洋山河旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市玉屏侗乡风情园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市德江县黔北工委旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "石阡县中坝街道佛顶山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "播州洪关",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "习水中国丹霞",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "新蒲水上大天门（云门囤）",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀红色长干山",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀神采八卦园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "红花岗深溪莲池湿地公园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "正安北郊湖公园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "凤冈县玛瑙山营盘遗址",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "遵义会议会址",
+    "level": "4A",
+    "region": "贵州",
+    "location": "遵义市"
+  },
+  {
+    "name": "贵州省安顺市西秀区虹山湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "普定黔山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区 + 贵州全省A级名录"
+  },
+  {
+    "name": "安顺市镇宁山水茂良旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市关岭落叶康养旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市西秀区大黑村旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "贵阳市乌当万象温泉景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "成人119元/儿童59元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "白云泉湖公园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "免费",
+    "source": "贵州全省A级名录 + 贵阳市"
+  },
+  {
+    "name": "贵阳市清镇时光贵州旅游区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "免费",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市乌当贵御温泉",
+    "level": "4A",
+    "region": "贵州",
+    "location": "成人88元/儿童44元",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市云岩区阳明祠景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市云岩区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市花溪高坡扰绕",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市花溪区高坡乡",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市南明河滨公园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市南明区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市花溪山王庙村",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市花溪区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市云岩区文昌阁景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市云岩区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "青岩古镇",
+    "level": "5A",
+    "region": "贵州",
+    "location": "贵阳市",
+    "source": "已知数据 + 贵州全省A级名录 + 贵阳市"
+  },
+  {
+    "name": "贵阳市清镇乡愁贵州景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵州省息烽县永阳街道猫洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "省修文县六屯镇桃源河旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市花溪区天河潭景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "丙安古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "土城古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "免费",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "大方奢香古镇",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "隆里古城",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "下司古镇",
+    "level": "4A",
+    "region": "贵州",
+    "location": "黔东南州",
+    "source": "贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "加榜梯田",
+    "level": "非A级",
+    "region": "贵州",
+    "location": "黔东南州",
+    "source": "贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "普安白水瀑布",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "钟山区大湾镇韭菜坪景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "盘州哒啦仙谷景区",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水A级景区 + 六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "水城玉舍森林景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "水城经济开发区尖山街道尖山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "盘州市刺梨产研中心",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "盘州大洞",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水A级景区 + 六盘水市 + 贵州全省A级名录 + 六盘水市"
+  },
+  {
+    "name": "钟山区月照社区双洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "盘州古驿胜境景区",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水市"
+  },
+  {
+    "name": "盘县沙淤高山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "玉舍转山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "六枝龙井温泉",
+    "level": null,
+    "region": "贵州",
+    "location": "-",
+    "source": "六盘水市"
+  },
+  {
+    "name": "穿行云海峡谷",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水市"
+  },
+  {
+    "name": "剑河温泉文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黎平佳所侗寨旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "麻江瑶韵河坝景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "麻江药谷江村景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "施秉高碑田园旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "剑河巫包红绣旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "锦屏文斗苗寨景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黎平黄岗侗寨景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黎平四寨侗寨景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "台江锦绣长滩景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "榕江大利侗寨景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "铜仁市碧江大明边城旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市石阡夜郎古泉旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市万山朱砂古镇旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "播州苟坝红色旅游",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "正安桃花源记",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀茅台酒镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "凤冈茶海之心",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "正安吉他文化产业园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水县贵州习酒酒谷",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "凤冈长碛古寨",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "桐梓太白古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水箐山公园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水文昌公园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "道真中华仡佬文化园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "湄潭七彩部落",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "桐梓盐道古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "余庆坊·河滨",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "红花岗百草园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "习水中国杉王",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀市贵州西苗故里",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "黄果树瀑布",
+    "level": "5A",
+    "region": "贵州",
+    "location": "安顺市",
+    "source": "已知数据"
+  },
+  {
+    "name": "赤水大瀑布",
+    "level": "4A",
+    "region": "贵州",
+    "location": "遵义市"
+  },
+  {
+    "name": "兴义万峰林",
+    "level": "4A",
+    "region": "贵州",
+    "location": "黔西南州",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "乌蒙大草原",
+    "level": "4A",
+    "region": "贵州",
+    "location": "六盘水市",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "妥乐古银杏",
+    "level": "4A",
+    "region": "贵州",
+    "location": "六盘水市"
+  },
+  {
+    "name": "妥乐古银杏景区",
+    "level": null,
+    "region": "贵州",
+    "location": "-",
+    "source": "六盘水市"
+  },
+  {
+    "name": "安龙博物馆",
+    "level": "4A",
+    "region": "贵州",
+    "location": "AAA",
+    "source": "安龙县"
+  },
+  {
+    "name": "西秀虹山湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区 + 贵州全省A级名录"
+  },
+  {
+    "name": "贵州省安顺市普定县猫洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市普定普屯坝旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市平坝飞虎山旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "贵阳市花溪龙井村",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市花溪区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市南明甲秀楼",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市南明区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市南明花果园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市南明区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵州省贵阳市白云区泉湖景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市开阳白马峪旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市修文桃源河旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市云岩区枣山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "黔南州荔波县瑶山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "汇川娄山关",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "施秉云台山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "兴义万峰湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "钟山梅花山",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水A级景区 + 六盘水市 + 贵州全省A级名录"
+  },
+  {
+    "name": "喀斯特溶洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "水城百车河景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "六枝牂牁江景区",
+    "level": null,
+    "region": "贵州",
+    "location": "六枝特区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "钟山韭菜坪景区",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "盘州虎跳峡旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "非遗博物馆",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "水城真龙山景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "水城滴水岩景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "水城猴儿关景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "百车河温泉",
+    "level": null,
+    "region": "贵州",
+    "location": "-",
+    "source": "六盘水市"
+  },
+  {
+    "name": "唯一国家级森林公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水市"
+  },
+  {
+    "name": "黎平纪念馆",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黄平县飞云大道湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "丹寨县龙泉镇东湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "施秉杉木河景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "镇远高过河景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "天柱三门塘景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "岑巩马家寨旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黎平八舟河景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "安顺黄果树景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "铜仁市碧江区灯塔",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市江口亚木沟旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "贵州省铜仁市万山区万山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市松桃苗王城旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市碧江百花渡旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市德江白果坨湿地公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市江口农夫山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市思南郝家湾旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市松桃潜龙洞旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市玉屏茶花泉旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市印江大圣墩旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市印江博物馆旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市玉屏凉庭寨旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "赤水四洞",
+    "level": "3A",
+    "region": "贵州",
+    "location": "75元",
+    "source": "贵州全省A级名录 + 遵义市"
+  },
+  {
+    "name": "余庆飞龙寨",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀市贵州美酒河",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "正安九道水",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "绥阳卧龙湖",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "余庆第三地生态园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "桐梓尧龙山",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "正安水车坝",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "余庆大乌江",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "仁怀盐津河",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "务川县田村故事里",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "百里杜鹃",
+    "level": "5A",
+    "region": "贵州",
+    "location": "毕节市",
+    "source": "已知数据 + 贵州全省A级名录"
+  },
+  {
+    "name": "荔波樟江",
+    "level": "5A",
+    "region": "贵州",
+    "location": "黔南州",
+    "source": "已知数据 + 贵州全省A级名录"
+  },
+  {
+    "name": "镇远古城",
+    "level": "5A",
+    "region": "贵州",
+    "location": "黔东南州",
+    "source": "已知数据 + 贵州全省A级名录"
+  },
+  {
+    "name": "赤水丹霞",
+    "level": "5A",
+    "region": "贵州",
+    "location": "遵义市",
+    "source": "已知数据 + 遵义市"
+  },
+  {
+    "name": "遵义市赤水丹霞旅游区",
+    "level": "3A",
+    "region": "贵州",
+    "location": "0851-22863700",
+    "source": "遵义市"
+  },
+  {
+    "name": "肇兴侗寨",
+    "level": "5A",
+    "region": "贵州",
+    "location": "黔东南州",
+    "source": "已知数据"
+  },
+  {
+    "name": "堂安侗寨",
+    "level": "非A级",
+    "region": "贵州",
+    "location": "黔东南州",
+    "highlights": "生态博物馆，梯田古寨"
+  },
+  {
+    "name": "岜沙苗寨",
+    "level": "非A级",
+    "region": "贵州",
+    "location": "黔东南州",
+    "highlights": "最后一个枪手部落"
+  },
+  {
+    "name": "平坝樱花",
+    "level": "非A级",
+    "region": "贵州",
+    "location": "安顺市",
+    "highlights": "万亩樱花，3月盛放"
+  },
+  {
+    "name": "安龙招堤旅游景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "**AAAA**",
+    "source": "安龙县"
+  },
+  {
+    "name": "黔西南州安龙打凼景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "AAA",
+    "source": "安龙县"
+  },
+  {
+    "name": "水域景观",
+    "level": "3A",
+    "region": "贵州",
+    "location": "1",
+    "source": "安龙县"
+  },
+  {
+    "name": "文化遗迹",
+    "level": "3A",
+    "region": "贵州",
+    "location": "1",
+    "source": "安龙县"
+  },
+  {
+    "name": "地质地貌",
+    "level": "3A",
+    "region": "贵州",
+    "location": "1",
+    "source": "安龙县"
+  },
+  {
+    "name": "文博院馆",
+    "level": "3A",
+    "region": "贵州",
+    "location": "1",
+    "source": "安龙县"
+  },
+  {
+    "name": "乡村田园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "1",
+    "source": "安龙县"
+  },
+  {
+    "name": "平坝塘约旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市关",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市关岭至野旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市紫云同合旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市普定沙湾旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市西秀龙青旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "安顺市经开娄湖旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区"
+  },
+  {
+    "name": "大方九洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "三穗贵洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "福泉古城",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "贞丰古城",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "高山草原",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "杜鹃花海",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "旧州古镇",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "息烽南山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "西冲玉带旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "钟山明湖湿地公园",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "水城米箩景区",
+    "level": null,
+    "region": "贵州",
+    "location": "水城区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "红六军团盘县会议会址旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "盘州市",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "钟山区大河温泉景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "水城木城景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "水城区东城花园景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "龙池公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "旧州古城",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "黎平翘街旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "雷山郎德旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "榕江古州古街文化旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "锦屏平鳌景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "从江四联景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "剑河革东镇屯州石板苗寨景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "雷山大塘景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "泉湖公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "武陵陶源旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市江口云舍旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市思南石林旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市石阡楼上旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市沿河南庄旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市碧江红董旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "桐梓杉坪",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "湄潭茶海生态园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "免费",
+    "source": "遵义市"
+  },
+  {
+    "name": "赤水竹海",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "播州花茂",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "凤冈知青文化园",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "凤冈九龙",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "赤水市大同古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "湄潭县永兴古镇",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "梵净山",
+    "level": "5A",
+    "region": "贵州",
+    "location": "铜仁市",
+    "source": "已知数据 + 贵州全省A级名录"
+  },
+  {
+    "name": "红枫湖",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市"
+  },
+  {
+    "name": "织金洞",
+    "level": "4A",
+    "region": "贵州",
+    "location": "毕节市",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "燕子岩国家森林公园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "遵义市"
+  },
+  {
+    "name": "野玉海",
+    "level": "4A",
+    "region": "贵州",
+    "location": "六盘水市"
+  },
+  {
+    "name": "万峰湖",
+    "level": "非A级",
+    "region": "贵州",
+    "location": "黔西南州",
+    "highlights": "湖光山色，垂钓胜地"
+  },
+  {
+    "name": "黔西南州安龙山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安龙县"
+  },
+  {
+    "name": "黄果树景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安顺A级景区 + 贵州全省A级名录"
+  },
+  {
+    "name": "天河潭景区",
+    "level": "4A",
+    "region": "贵州",
+    "location": "10元（门票），80元（套票含旱洞观光、观光车往返）",
+    "source": "贵阳市"
+  },
+  {
+    "name": "贵阳市观山湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 贵阳市"
+  },
+  {
+    "name": "贵阳市花溪山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵阳市"
+  },
+  {
+    "name": "金海湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "七星关",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "义龙山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "娄山关",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "韭菜坪旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "钟山区文化馆旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "龙头山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "真龙山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "猴儿关",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "梅花山",
+    "level": null,
+    "region": "贵州",
+    "location": "-",
+    "source": "六盘水A级景区 + 六盘水市"
+  },
+  {
+    "name": "年到馆",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水市"
+  },
+  {
+    "name": "云台山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "马鞍山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "泉工业旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "海龙屯景区",
+    "level": "3A",
+    "region": "贵州",
+    "location": "65元",
+    "source": "遵义市"
+  },
+  {
+    "name": "休闲度假",
+    "level": "3A",
+    "region": "贵州",
+    "location": "1",
+    "source": "安龙县"
+  },
+  {
+    "name": "安龙县笃山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安龙县"
+  },
+  {
+    "name": "招堤旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "安龙县"
+  },
+  {
+    "name": "贵阳市双龙森林公园",
+    "level": "4A",
+    "region": "贵州",
+    "location": "贵阳市双龙航空港经济区",
+    "source": "贵阳市"
+  },
+  {
+    "name": "花溪湿地公园",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 贵阳市"
+  },
+  {
+    "name": "息烽县南山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录"
+  },
+  {
+    "name": "黄平旧州古城",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "贵州全省A级名录 + 黔东南A级景区"
+  },
+  {
+    "name": "钟山区明湖",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "六盘水A级景区"
+  },
+  {
+    "name": "玉舍国家森林公园",
+    "level": null,
+    "region": "贵州",
+    "location": "-",
+    "source": "六盘水市"
+  },
+  {
+    "name": "钟山区荷城景区",
+    "level": null,
+    "region": "贵州",
+    "location": "钟山区",
+    "source": "六盘水市"
+  },
+  {
+    "name": "施秉县城关",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "台江县施洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "麻江县龙山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "三穗县颇洞",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "阳河旅游景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "贵州省免费景区",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "黔东南A级景区"
+  },
+  {
+    "name": "贵州省石阡县汤山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "铜仁市万山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "德江县高山",
+    "level": null,
+    "region": "贵州",
+    "location": "",
+    "source": "铜仁市"
+  },
+  {
+    "name": "湄潭县中国茶海",
+    "level": "3A",
+    "region": "贵州",
+    "location": "",
+    "source": "遵义市"
+  },
+  {
+    "name": "县中国工农红军西路军纪念馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "县红军长征毛泽东旧居纪念馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "州创意文化产业园工业遗存景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "城关区段家滩路704号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "牦牛乳产业园工业旅游观光景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "月被列入全国红色旅游经典景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "到郎木寺旅游郎木寺大峡谷",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "保安族民俗文化生态旅游园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "兰州战役沈家岭战斗遗址景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "七里河区魏岭乡沈家岭村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "狠抓旅游服务质量提升和景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "栖云田园小镇景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "榆中县城关镇李家庄村栖云小镇",
+    "source": "web_search + 兰州A级景区"
+  },
+  {
+    "name": "酒泉市敦煌市月牙泉镇鸣沙山",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "四川达仓郎木格尔底寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "四川境内郎木寺大峡谷",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "不然你就看不到郎木寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "乐现代丝路田园综合体旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "张掖国家沙漠体育公园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市通渭县榜罗镇革命遗址",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "曲县尕秀藏寨文化生态旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "甘肃三木自行车博物馆",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "城关区南滨河东路5300号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "鑫源现代农业休闲观光景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "红古区花庄镇柳家村688号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "冰沟河生态文化旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "掖市临泽县倪家营镇南台村丹霞",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "什川世界第一古梨园景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "皋兰县什川镇上泥湾村3号",
+    "source": "web_search + 兰州A级景区"
+  },
+  {
+    "name": "榆中县城关镇兴隆山",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 兰州A级景区"
+  },
+  {
+    "name": "文县白马盛典演艺园旅游景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "射击篝火晚会等草原",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "洪泥石流灾害纪念园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "敦煌鸣沙山",
+    "level": null,
+    "region": "甘肃",
+    "location": "酒泉市",
+    "source": "web_search + 酒泉A级景区"
+  },
+  {
+    "name": "兰州西部恐龙水乐园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "嘉峪关方特欢乐世界景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "凉州区神州荒漠野生动物园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "酒泉生态文化博览园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "徽县金徽酒文化生态旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "文县白马河民俗风情旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "刘家峡国际滑翔营地景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "酒泉市敦煌市七里镇白马塔",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "兰州徐家山森林公园景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "城关区盐场路枣树沟18号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "海德堡（兰州）极地海洋世界",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "七里河建西东路303号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "古浪战役纪念馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "酒泉酒文化博览园景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "兰州栖云田园小镇景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "京东拉卜楞甘南馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "西连巴藏乡后背山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "茨日那毛主席旧居景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "日红军到达旺藏寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "西三面为丘陵草原",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "酒泉卫星发射中心景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "雪域紫亭文化生态景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "礼县秦文化博物馆旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "兰州树屏食品工业文化园",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县树屏镇毛茨村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "城关区北滨河中路白塔山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "合作实施苏武沙漠景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "平山湖大峡谷",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 张掖A级景区"
+  },
+  {
+    "name": "张掖神沙窝太阳岛景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "兰州金城关",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 酒泉A级景区"
+  },
+  {
+    "name": "兰州水车博览园景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "城关区南滨河东路524号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州市七里河区石佛沟景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "兰州吐鲁沟公园景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "永登县连城镇吐鲁沟",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "奇花异草遍布山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "以下依次为高山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "描绘出无数奇山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "为藏书最多的寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "甘肃舟曲特大山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "达拉河穿行岷山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "紫轩葡萄酒庄园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "黄河石林",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "白银市",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "冰沟丹霞",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "张掖市",
+    "source": "张掖A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "滨河九粮液文化旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "甘州区张掖芦水湾生态景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "丹霞口文旅小镇景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "瓜州锁阳城遗址景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "西市通渭县悦心国际书画村景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市陇西县李家龙宫景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市岷县狼渡滩草原景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "成县陈院生态园旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "湾梦谷古羌民俗旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "临夏八坊十三巷景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "仁寿山生态文化旅游景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "安宁区安宁堡",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "甘肃天庆博物馆",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "城关区雁北路1599号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州野生动物园景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "安宁区忠和镇崖川村8号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州祥龙生态园景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "伏龙坪街道民族村党员林",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "皋兰县生态农业观光园景区",
+    "level": "2A",
+    "region": "甘肃",
+    "location": "皋兰县石洞镇西电工程水利管理处水库",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "©版权所有：临夏州营商环境建设局",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "[网站声明](/snipet/371.html)",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "鸣沙山月牙泉",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "酒泉市",
+    "source": "已知数据"
+  },
+  {
+    "name": "张掖七彩丹霞",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "张掖市",
+    "source": "已知数据 + 张掖A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "水墨丹霞",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "永登县树屏镇杏花村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "文县碧口古镇旅游景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 酒泉A级景区"
+  },
+  {
+    "name": "定西市渭源县元古堆景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 酒泉A级景区"
+  },
+  {
+    "name": "兰州市城关区南滨河",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "兰州市城关区白塔山",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "兰州市安宁区仁寿山",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "青城古镇",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "榆中县青城镇校场路青城村1号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "景区内景观湖",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "免费代办所有景区",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "形态各异的湖",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "整个景区高山杜鹃成林",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "米拉日巴佛阁景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "俄界会议遗址",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "白银区水川黄河湿地景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "白银区大坪凤园花海旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "天水市秦州区青鹃山旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "民勤苏武沙漠景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "民勤县沙井文化民俗旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "马蹄生态文化旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "张掖市甘州区平山湖景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "泾川县西王母文化大景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "酒泉祁连苇海景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "玉门油田红色旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "华池南梁红色旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "庆阳市环县东老爷山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "甘肃省庆阳市合水县花溪谷景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市渭源县渭河源景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市渭源县首阳山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市临洮县岳麓山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市临洮县南屏山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "岷县岷州会议旧址红色旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "两当兵变红色旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "徽县金徽矿业旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "兰州金城公园",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "西固区公园路1号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "越国开心农场旅游景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县柳树乡黑城村744号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "金城鼎源生态旅游景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "西固区杏胡台南山林场2号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "龙王池欢乐谷景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县树屏镇树屏村四社",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "永登幸福农场旅游景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县柳树镇牌路村七社",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州雁滩公园景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "城关区天水北路23号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "榆中县凤凰民俗小镇景区",
+    "level": "2A",
+    "region": "甘肃",
+    "location": "榆中县城关镇南关村290号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰山三台阁旅游风景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "城关区皋兰山三台阁景区",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "文殊山石窟群旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "裕固风情走廊旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "敦煌莫高窟",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "酒泉市",
+    "source": "已知数据"
+  },
+  {
+    "name": "兰州兴隆山景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "榆中县城关镇兴隆山村336号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州市永登县城关",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "甘肃科技馆",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "一挂挂瀑布",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "大峪沟森林",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "巴尔斯雪山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "雅丹魔鬼城",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "酒泉市",
+    "highlights": "敦煌雅丹地貌"
+  },
+  {
+    "name": "六大宗主寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "青藏高原山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "李家坟古墓",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "阿子塘宝塔",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "南接拉尕山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "内有郎木洞",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "阿万仓草原",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "尼玛外香寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "兰州市/兰州新区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "25",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "敦煌白马塔景区",
+    "level": "1A",
+    "region": "甘肃",
+    "location": "酒泉市",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "天水市秦州区南山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "武山水帘洞景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "甘谷大像山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "天梯山石窟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "凉州白塔寺景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "张掖大佛寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "高台县大湖湾文化旅游风景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "肃南裕固族自治县文殊寺石窟",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "灵台县古灵台荆山森林公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "敦煌市阳关镇阳关景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "酒泉市玉门赤金峡风景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "金塔县沙漠胡杨林景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "玉泽湖生态旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "庆城药王洞",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "遮阳山国家旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "成县西狭颂旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "康县花桥村旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "宕昌县哈达铺红色旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "永靖县刘家峡恐龙国家地质公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "玛曲县阿万仓湿地景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "皋兰石洞寺景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "皋兰县梨花南路",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州植物园景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "安宁区枣林路以北施家湾苗圃1号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州黄河楼景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "七里河南滨河中路1501号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "永登猪驮山景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县苦水镇苦水街",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "老家•浪街景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "榆中县浪街村浪街社122号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "青龙山公园景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县城关镇青龙路1696号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州水车园景区",
+    "level": "2A",
+    "region": "甘肃",
+    "location": "七里河区南滨河中路4号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "西固区达川三江台景区",
+    "level": "2A",
+    "region": "甘肃",
+    "location": "西固区达川镇达家台",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "城区/县区",
+    "level": "2A",
+    "region": "甘肃",
+    "location": "景区数量",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "西固区杏胡台南山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "榆中县城关镇南关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "五泉山公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "信用双公示",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "信用红黑榜",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "犹如一幅山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "巴尔斯生态旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "距兴隆山",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "生态文化旅游景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "而且那天景区",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "文县天池旅游景区",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 酒泉A级景区"
+  },
+  {
+    "name": "去领悟山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "峡内的山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "森林草原",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "河湾峡谷",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "峡内群山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "原始森林",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "向往清泉",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "八角古城",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "桑科草原",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "拉卜楞寺",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "甘南州",
+    "highlights": "世界最长转经廊",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "甘加秘境",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "甘南州",
+    "highlights": "白石崖下的秘境"
+  },
+  {
+    "name": "阳关遗址",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "酒泉市",
+    "highlights": "西出阳关无故人"
+  },
+  {
+    "name": "悬壁长城",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "嘉峪关市"
+  },
+  {
+    "name": "背依风山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "面对龙山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "草甸草原",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "古战术布景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "当周草原",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "在安多藏区最主要寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "陇上名山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "则岔石林景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "碌曲县三大著名旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "一夫当关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "岷山峡谷",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "嘉峪关市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "3",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "东湖生态旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "金昌市紫金花城景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "靖远县水岸三合旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "武威市沙漠公园景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "张掖市屋兰古镇景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "敦煌世界地质公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "酒泉天宝景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "康县阳坝旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "两当县云屏三峡旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "宕昌县山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "盛世滨湖",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "兰州石源景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "榆中县和平镇和定大道6号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "玉泉山庄景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "榆中县定远镇定远村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "龙泉山庄",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "和平镇牡丹园向南2公里",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "云上清谷景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "榆中县定远镇水岔沟村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兰州老街景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "七里河西津西路600号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "河口古镇",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "西固区河口镇河口村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "树屏小镇景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "永登县树屏镇刘家湾村",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "雁滩公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "金城公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "可获各大景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "五一场馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "政策法规",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "联合奖惩",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "天祝华藏景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "崆峒山",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "平凉市",
+    "source": "已知数据 + 酒泉A级景区"
+  },
+  {
+    "name": "麦积山",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "天水市",
+    "source": "已知数据 + 酒泉A级景区"
+  },
+  {
+    "name": "临夏州炳灵寺",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "临夏州",
+    "source": "web_search + 已知数据 + 酒泉A级景区"
+  },
+  {
+    "name": "官鹅沟",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "陇南市",
+    "source": "已知数据 + 酒泉A级景区"
+  },
+  {
+    "name": "月牙泉景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "兰州市七里河",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "临夏三景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "白桦林景区",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "静观山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "位于临夏回族自治州积石山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "县大河",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "湾架山",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "冰沟河",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "扎尕那",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "甘南州",
+    "highlights": "石头城秘境，亚当夏娃出生地",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "郎木寺",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "甘南州",
+    "highlights": "东方小瑞士，川甘交界",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "马蹄寺",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "张掖市"
+  },
+  {
+    "name": "扁都口",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "张掖市",
+    "highlights": "油菜花海"
+  },
+  {
+    "name": "玉门关",
+    "level": "非A级",
+    "region": "甘肃",
+    "location": "酒泉市",
+    "highlights": "春风不度玉门关"
+  },
+  {
+    "name": "熊猫沟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "太阳沟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "冶力关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "莲花山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "冶海湖",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "大峪沟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "合作市郊南山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "拉尕山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "赛尔布景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "巴寨沟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "舟曲县后北山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "翠峰山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "二郎山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "腊子口景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "西柯河景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "克琼湖",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "金昌市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "5",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "白银市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "10",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "天水市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "28",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "武威市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "12",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "张掖市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "23",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "平凉市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "30",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "酒泉市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "36",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "庆阳市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "12",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "定西市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "9",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "陇南市",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "23",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "临夏州",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "28",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "甘南州",
+    "level": "3A",
+    "region": "甘肃",
+    "location": "19",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "兰州市",
+    "level": "2A",
+    "region": "甘肃",
+    "location": "6",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "嘉峪关",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "金昌市金水湖景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "秦州区伏羲庙景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "凉州会盟纪念馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "高台县月牙湖景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "山丹县焉支山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "临泽县流沙河景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "崇信县龙泉寺景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "庄浪县云崖寺景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "泾川县田家沟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "庆阳市龙栖谷旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "庆阳市周祖陵景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "贵清山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "武都区万象洞旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "康乐县胭脂湖景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "康乐县草长沟景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "石佛沟景区",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "七里河区阿干镇",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "金城关",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "城关区北滨河中路白塔山1号",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "龙泉山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "猪驮山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "兴隆山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "仁寿山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "石洞寺",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "甘肃省博物馆",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "组团关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "落地关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "行程关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "武威A级景区"
+  },
+  {
+    "name": "回应关",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "外星谷旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "祁连山",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "张掖A级景区"
+  },
+  {
+    "name": "榆中县城关",
+    "level": "4A",
+    "region": "甘肃",
+    "location": "",
+    "source": "web_search + 兰州A级景区"
+  },
+  {
+    "name": "北邻宕昌县南湖",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "玛曲县景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区 + 酒泉A级景区"
+  },
+  {
+    "name": "秦州区玉泉景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "秦安县凤山景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "武威市雷台景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "张掖湿地公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "环县环州故城旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "生态旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "西固区公园",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "皋兰县石洞",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "兰州A级景区"
+  },
+  {
+    "name": "群旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "酒泉A级景区"
+  },
+  {
+    "name": "中国旅游景区",
+    "level": null,
+    "region": "甘肃",
+    "location": "",
+    "source": "甘南A级景区"
+  },
+  {
+    "name": "广西百色东北三省游客免费景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "川生态高值农业科技示范园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "典型喀斯特地貌自然石山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "贵港A级景区"
+  },
+  {
+    "name": "广西大桂山国家森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "田阳敢壮山布洛陀遗址景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "右江工农民主政府旧址景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "乐业大石围天坑群景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "乐业红七红八军纪念馆景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "涠洲岛南湾鳄鱼山景区",
+    "level": "5A",
+    "region": "广西",
+    "location": "",
+    "source": "崇左A级景区 + 梧州A级景区"
+  },
+  {
+    "name": "柳工机械股份有限公司旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "白莲洞洞穴科学博物馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "西乡塘区美丽南方老木棉·匠园",
+    "level": "3A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "绿地缤纷天地特色街区",
+    "level": "3A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "太平天国金田起义地址景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "靖西岜蒙福峒山生态旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "龙云山故事小镇景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "乐业五台山森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "隆林后龙山森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "南宁相思湖",
+    "level": "3A",
+    "region": "广西",
+    "location": "2025年度拟评定3A",
+    "source": "南宁"
+  },
+  {
+    "name": "梧州天龙顶山地公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "南丹笼箱盖枫杏生态旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "东兰民间铜鼓收藏馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "瓦氏夫人文化公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "德保红叶森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "古龙山大峡谷",
+    "level": "4A",
+    "region": "广西",
+    "location": "百色市",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "布柳河仙人桥景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "隆林张家寨民俗村景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "崇左生态环境加关",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "崇左A级景区"
+  },
+  {
+    "name": "柳州市马鹿山奇石博览园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州螺蛳粉产业园旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "卡乐星球欢乐世界旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "顶蛳山田园风光区",
+    "level": "4A",
+    "region": "广西",
+    "location": "邕宁区",
+    "source": "南宁"
+  },
+  {
+    "name": "广西文化艺术中心",
+    "level": "3A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "北回归线标志公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "巴平湿地森林康养旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "两江四湖",
+    "level": "5A",
+    "region": "广西",
+    "location": "桂林市",
+    "source": "已知数据 + 梧州A级景区"
+  },
+  {
+    "name": "百色起义纪念园",
+    "level": "5A",
+    "region": "广西",
+    "location": "百色市",
+    "source": "已知数据"
+  },
+  {
+    "name": "平果黎明通天河旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "德保芳山文化园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "通灵大峡谷",
+    "level": "4A",
+    "region": "广西",
+    "location": "百色市",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "凌云茶山金字塔景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "罗妹莲花洞景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "乐业兰花科普园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "田林县万吉山森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "隆林三冲缘高山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "广西鹿寨香桥岩风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "侗天宫文化景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区 + 梧州A级景区"
+  },
+  {
+    "name": "花果山生态景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "鹿寨拉沟乡五家景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "南宁市文化旅游艺术园（南宁之夜、中央公园、广西美术馆）",
+    "level": "4A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "梧州市军事体育文化园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "藤县石表山休闲旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "北部湾花卉公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "岜蒙福洞山生态旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "巴马活泉水文化景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "罗城天河彩虹谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "走进陶瓷博物馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "独秀峰·王城景区",
+    "level": "5A",
+    "region": "广西",
+    "location": "桂林市",
+    "source": "已知数据"
+  },
+  {
+    "name": "德天跨国瀑布",
+    "level": "5A",
+    "region": "广西",
+    "location": "崇左市",
+    "source": "崇左A级景区 + 已知数据"
+  },
+  {
+    "name": "百色欢乐小镇景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "田东湿地公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "田东十里莲塘景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "矮马王国景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区 + 百色A级景区"
+  },
+  {
+    "name": "靖西锦绣古镇景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "靖西小城故事景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "那坡镇安公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凌云泗城文庙景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凌云纳灵河谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "科普教育基地景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "乐业穿洞天坑景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "林各族自治县腊仁欢乐水乡景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "全区各收门票景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "广西661个A级景区"
+  },
+  {
+    "name": "贵港市港南区辖区三景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "贵港A级景区"
+  },
+  {
+    "name": "柳州市三江县大侗寨景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市融安石门仙湖旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "元宝山龙女沟景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市融水县老君洞景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融水风情苗乡景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市君武森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融水雨卜苗寨景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融安县沙子石岩生态旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融水田塘瑶寨景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "广西八桂田园",
+    "level": "4A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市首创儿童乐园",
+    "level": "4A",
+    "region": "广西",
+    "location": "2023年评定",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市马山县小都百旅游景区",
+    "level": "4A",
+    "region": "广西",
+    "location": "马山县",
+    "source": "南宁"
+  },
+  {
+    "name": "宾阳县古辣稻花香里旅游区",
+    "level": "4A",
+    "region": "广西",
+    "location": "宾阳县",
+    "source": "南宁"
+  },
+  {
+    "name": "古辣稻花香里旅游区",
+    "level": "3A",
+    "region": "广西",
+    "location": "古辣镇蔡村",
+    "source": "南宁"
+  },
+  {
+    "name": "鹿寨香桥岩溶国家地质公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "富川神剑石林景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "黄姚古镇",
+    "level": "5A",
+    "region": "广西",
+    "location": "贺州市",
+    "source": "已知数据 + 梧州A级景区"
+  },
+  {
+    "name": "凤山巴腊猴山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "天峨云岭梦乡景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "银杉森林公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "桂林乐满地",
+    "level": null,
+    "region": "广西",
+    "location": "桂林市",
+    "source": "已知数据"
+  },
+  {
+    "name": "南宁大明山",
+    "level": "4A",
+    "region": "广西",
+    "location": "南宁市"
+  },
+  {
+    "name": "百色大王岭景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "德保吉星岩景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "靖西渠洋湖景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凌云浩坤湖景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凌云水源洞景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凌云博物馆景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凌云独秀峰景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "西林宫保府景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "防城港江山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "广西661个A级景区"
+  },
+  {
+    "name": "玉林大容山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "广西661个A级景区"
+  },
+  {
+    "name": "南江古遗址",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "贵港A级景区"
+  },
+  {
+    "name": "柳州博物馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市三江县丹洲景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州城市规划展览馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市工业博物馆景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市雀儿山公园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "岜公塘公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融水老子山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融水县龙宝大峡谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "三江县侗族博物馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "广西规划馆",
+    "level": "4A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "五象湖公园",
+    "level": "4A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁园博园",
+    "level": "4A",
+    "region": "广西",
+    "location": "邕宁区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市上林鼓鸣寨度假景区",
+    "level": "4A",
+    "region": "广西",
+    "location": "上林县",
+    "source": "南宁"
+  },
+  {
+    "name": "上林县大庙江生态旅游景区",
+    "level": "4A",
+    "region": "广西",
+    "location": "上林县",
+    "source": "南宁"
+  },
+  {
+    "name": "大庙江生态旅游度假区",
+    "level": "4A",
+    "region": "广西",
+    "location": "广西壮族自治区文化和旅游厅",
+    "source": "上林县"
+  },
+  {
+    "name": "南宁博物馆",
+    "level": "3A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "上林县大明山茶园景区",
+    "level": "3A",
+    "region": "广西",
+    "location": "3A",
+    "source": "南宁"
+  },
+  {
+    "name": "广西美术馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "梁羽生公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "东兴陈公馆景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "钦州八寨沟旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "五皇山自然风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "西山泉旅游度假景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "北流勾漏洞风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "环浩坤湖山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "天龙大峡谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "凤山鸳鸯洞景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "东兰天宝山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "罗城天门山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "百崖大峡谷",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "圣堂大峡谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "南宁市金花茶公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "产品体验馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "世外桃源",
+    "level": "4A",
+    "region": "广西",
+    "location": "桂林市"
+  },
+  {
+    "name": "龙脊梯田",
+    "level": "4A",
+    "region": "广西",
+    "location": "桂林市"
+  },
+  {
+    "name": "靖江王城",
+    "level": null,
+    "region": "广西",
+    "location": "桂林市"
+  },
+  {
+    "name": "明仕田园",
+    "level": "4A",
+    "region": "广西",
+    "location": "崇左市"
+  },
+  {
+    "name": "北海老街",
+    "level": "4A",
+    "region": "广西",
+    "location": "北海市"
+  },
+  {
+    "name": "北海银滩",
+    "level": "4A",
+    "region": "广西",
+    "location": "北海市"
+  },
+  {
+    "name": "龙潭公园",
+    "level": "4A",
+    "region": "广西",
+    "location": "柳州市"
+  },
+  {
+    "name": "程阳八寨",
+    "level": "4A",
+    "region": "广西",
+    "location": "柳州市",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "兴坪古镇",
+    "level": "非A级",
+    "region": "广西",
+    "location": "桂林市",
+    "highlights": "20元人民币背景地"
+  },
+  {
+    "name": "旧县古村",
+    "level": "非A级",
+    "region": "广西",
+    "location": "桂林市",
+    "highlights": "遇龙河畔古村落"
+  },
+  {
+    "name": "靖西鹅泉景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "靖西龙潭湿地公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "红色彩架景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "桑梓平怀景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "凤山世界地质公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "乐业县秀美百坭景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "桂林漓江景区",
+    "level": "5A",
+    "region": "广西",
+    "location": "",
+    "source": "崇左A级景区"
+  },
+  {
+    "name": "查看相关",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "广西661个A级景区"
+  },
+  {
+    "name": "贵港市港南区三景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "贵港A级景区"
+  },
+  {
+    "name": "柳州龙潭景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳侯公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州文庙景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市百里柳江旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "祥荷乡韵景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "鹿寨县中渡古镇",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "百朋荷苑景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "融水县田头苗寨景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "鹿寨县山楂之恋景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "龙门水都景区",
+    "level": "4A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市邕州古城景区",
+    "level": "4A",
+    "region": "广西",
+    "location": "2023年评定",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市新秀公园",
+    "level": "3A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市花卉公园",
+    "level": "3A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "布泉龙会景区",
+    "level": "3A",
+    "region": "广西",
+    "location": "2025年度拟评定3A",
+    "source": "南宁"
+  },
+  {
+    "name": "邕州古韵旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "中央公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "霞客桃园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "上林县"
+  },
+  {
+    "name": "天书侠谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "三庙两馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "湖南会馆",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "桂林丹霞",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "十万大山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "越州天湖景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "容州古城",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "陆川县谢鲁山庄景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "鹅泉生态风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "紫云仙境景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "蛮降农耕旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "邕宁区蒲津公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "广西梧州市白云山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "青秀山",
+    "level": "5A",
+    "region": "广西",
+    "location": "南宁市",
+    "source": "已知数据 + 防城港A级景区"
+  },
+  {
+    "name": "银子岩",
+    "level": "4A",
+    "region": "广西",
+    "location": "桂林市"
+  },
+  {
+    "name": "芦笛岩",
+    "level": "4A",
+    "region": "广西",
+    "location": "桂林市"
+  },
+  {
+    "name": "遇龙河",
+    "level": "4A",
+    "region": "广西",
+    "location": "桂林市"
+  },
+  {
+    "name": "伊岭岩",
+    "level": "4A",
+    "region": "广西",
+    "location": "南宁市"
+  },
+  {
+    "name": "大瑶山",
+    "level": "4A",
+    "region": "广西",
+    "location": "来宾市"
+  },
+  {
+    "name": "猫儿山",
+    "level": "4A",
+    "region": "广西",
+    "location": "桂林市",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "相公山",
+    "level": "非A级",
+    "region": "广西",
+    "location": "桂林市",
+    "highlights": "漓江最佳观景台"
+  },
+  {
+    "name": "浩坤湖",
+    "level": "非A级",
+    "region": "广西",
+    "location": "百色市",
+    "highlights": "人间仙境，人少景美"
+  },
+  {
+    "name": "凌云泗城州府景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "安澜塔",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "贵港A级景区"
+  },
+  {
+    "name": "柳州市立鱼峰风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市园博园景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州柳城县知青城景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳州市都乐岩景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "仙人山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区 + 梧州A级景区"
+  },
+  {
+    "name": "古岭龙景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "柳城县红马山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "鹿寨县鹿鸣谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "南宁市动物园",
+    "level": "4A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市中华茉莉园",
+    "level": "4A",
+    "region": "广西",
+    "location": "横州市",
+    "source": "南宁"
+  },
+  {
+    "name": "西乡塘区芦仙山风景区",
+    "level": "3A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁市大王滩风景区",
+    "level": "3A",
+    "region": "广西",
+    "location": "良庆区",
+    "source": "南宁"
+  },
+  {
+    "name": "宾阳县白鹤观旅游度假区",
+    "level": "3A",
+    "region": "广西",
+    "location": "宾阳县",
+    "source": "南宁"
+  },
+  {
+    "name": "起凤山",
+    "level": "3A",
+    "region": "广西",
+    "location": "武鸣区",
+    "source": "南宁"
+  },
+  {
+    "name": "上林县福人湖",
+    "level": "3A",
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "顶蛳山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "大明山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "南宁上林县大龙湖景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "上林县"
+  },
+  {
+    "name": "鼓鸣寨景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "上林县"
+  },
+  {
+    "name": "龙母庙景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "南宁市凤凰谷景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "龙潭江景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "叠彩山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "伏波山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "天门山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "八角寨景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "六峰山",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "平天山国家森林公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "都峤山风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "大容山国家森林公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "陆川县龙珠湖",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "兴业县鹿峰山风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "吉星岩景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "百色西林县宫保府景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "神仙湖景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "姑婆山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "玉石林景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "珍珠岩风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "丹炉山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "长生洞景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "云观天旅游景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "圣堂山景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "贵港市九凌湖旅游风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "玉林A级景区"
+  },
+  {
+    "name": "田阳田州古城景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "靖西旧州景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "百色A级景区"
+  },
+  {
+    "name": "龟山风景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "贵港A级景区"
+  },
+  {
+    "name": "三江县冠洞景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "鹿寨县笑缘景区",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "柳州A级景区"
+  },
+  {
+    "name": "秀美邕江·邕州古韵旅游景区",
+    "level": "4A",
+    "region": "广西",
+    "location": "西乡塘区",
+    "source": "南宁"
+  },
+  {
+    "name": "宾阳县名山",
+    "level": "3A",
+    "region": "广西",
+    "location": "",
+    "source": "南宁"
+  },
+  {
+    "name": "龙潭国家森林公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "红叶森林公园",
+    "level": null,
+    "region": "广西",
+    "location": "",
+    "source": "梧州A级景区"
+  },
+  {
+    "name": "市中国工农红军西路军纪念馆",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海清洁能源利用展示馆景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "2020年5A创建单位",
+    "level": null,
+    "region": "青海",
+    "location": "80多家（竞争激烈）",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "大通国家森林公园察汗河景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "大通国家森林公园鹞子沟景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海藏医药文化博物馆",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "我省文旅部门持续推动景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "德令哈农垦文化博物馆景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "治县阿河滩地质文化村旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "隆县阿河滩地质文化村旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "海县图旦达杰民俗文化旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "尕麻格萨尔王莲花圣殿旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "尔文格萨尔文化史诗村旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海柴达木农垦莫河",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "格尔木市将军楼文化主题公园",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "青藏高原自然博物馆",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "乌鲁木齐天山大峡谷",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "互助油嘴湾生态文化景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "藏传佛教文化与民俗旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海大漠红枸杞工业旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "玛柯河原始森林生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "格尔木察尔汗盐湖景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "昆仑玉文化博物馆",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "德令哈天文科普馆景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "祁连县祁华锦秀峨堡古城",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "可可西里",
+    "level": "非A级",
+    "region": "青海",
+    "location": "玉树州",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "门源百里油菜花海景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "格萨尔文化产业园旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "互助土族故土园",
+    "level": null,
+    "region": "青海",
+    "location": "海东市",
+    "source": "已知数据"
+  },
+  {
+    "name": "海东市河湟文化博物馆景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "大理南诏风情岛",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "大理剑川石宝山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "欢迎您访问青海",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "分别是慕容古寨景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "狮龙宫殿旅游景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search + 玉树A级景区"
+  },
+  {
+    "name": "恶魔之眼艾肯泉",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海西州",
+    "highlights": "喷涌泉眼航拍极美"
+  },
+  {
+    "name": "315火星公路",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海西州",
+    "highlights": "U型公路，火星地貌"
+  },
+  {
+    "name": "海晏县文迦牧场景区等旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "西宁市红叶谷休闲生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "西宁锦熙丰生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "湟源丹噶尔古城",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "西宁湟源大黑沟旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "托素湖高原生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "玉树称多赛巴寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "平安区石碑瑞丰生态旅游景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "青海省东北部大通山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "西宁市青海藏文化馆",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "首批省级生态旅游景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "同德县宗日遗址文化旅游景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "门源油菜花海",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海北州",
+    "highlights": "7月万亩油菜花"
+  },
+  {
+    "name": "大柴旦翡翠湖景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "洛藏族自治州班玛县红军沟景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "族自治州泽库和日生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "族自治县松多生态文化旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "湟中区包勒麦草乐园景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "西宁市东关清真大寺",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海赞普林卡旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "乐都柳湾彩陶旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "松山原始森林风景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "化隆县雄先岗山生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "囊谦县尕尔寺大峡谷",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "囊谦县达那河谷生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "称多县尕朵觉悟神山旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "阿尼玛卿雪山旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "久治年宝玉则景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "人民日报海",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "通回族土族自治县边麻沟花海",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search + 果洛A级景区"
+  },
+  {
+    "name": "茫崖艾肯泉景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "湟源县宗家沟文化旅游景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "福安白云山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "天门市茶圣故里园景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "玉树市博物馆小镇景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "为推动青海",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "进一步加强景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "祁连山草原",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海北州",
+    "highlights": "中国六大最美草原之一"
+  },
+  {
+    "name": "外星人遗址",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海西州",
+    "highlights": "托素湖畔神秘管状物"
+  },
+  {
+    "name": "同仁市扎毛村乡村旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "北山土楼观旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "大通老爷山",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "大通娘娘山景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海日月山旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "平安峡群寺森林公园",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "乐都区农业示范园旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "上北山省级森林公园",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "黄河第一湾景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "兴海赛宗寺",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "阿尼格日佛景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "玉树隆宝滩旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "文成公主庙景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "玉树当卡寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "玉树结古寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "星星海生态旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "东格措钠湖",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "格萨尔林卡旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "茶卡盐湖",
+    "level": "5A",
+    "region": "青海",
+    "location": "海西州",
+    "source": "已知数据 + 海北A级景区"
+  },
+  {
+    "name": "阿咪东索",
+    "level": null,
+    "region": "青海",
+    "location": "海北州",
+    "source": "web_search + 已知数据"
+  },
+  {
+    "name": "青海南山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "顾村公园",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "沙溪古镇",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "七夕公园",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "湿地古杨景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "大美青海",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "伦布夏果景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "甘德县班玛仁拓国家湿地公园",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "水上雅丹",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海西州",
+    "highlights": "世界唯一水上雅丹地貌"
+  },
+  {
+    "name": "年保玉则",
+    "level": "非A级",
+    "region": "青海",
+    "location": "果洛州",
+    "highlights": "天神后花园"
+  },
+  {
+    "name": "同德县石藏丹霞景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "景观类型",
+    "level": null,
+    "region": "青海",
+    "location": "雪山、峡谷、丹霞、石林、草原、林海、田园、村庄",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "绿水青山",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "西宁市人民公园",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "乐都区河湟碑林景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "祁连风光旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "河南县瀞渡工业旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "可鲁克湖",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "都兰县海寺花海景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "乌兰县哈里哈图国家森林公园",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "天峻县神湖之源旅游风景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "久治白玉旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "久治县德合龙寺景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海湖",
+    "level": "5A",
+    "region": "青海",
+    "location": "海南州",
+    "source": "web_search + 已知数据 + 玉树A级景区"
+  },
+  {
+    "name": "塔尔寺",
+    "level": "5A",
+    "region": "青海",
+    "location": "西宁市",
+    "source": "已知数据 + 玉树A级景区"
+  },
+  {
+    "name": "生物多样性城市会客厅景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "日月山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "天台山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "云梦山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "紫金山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "天柱山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "广宗寺",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "露水河",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "白云山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "天宁寺",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "吒溪河景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "九宫山景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "狮子关景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "小南海",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "月牙湖",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "须弥山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "首批省级生态旅游景区为青海",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "博尔塔",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "进入关",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "近期关",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "经有关",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "泽库县幸福山景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "岗什卡景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "天桥山景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "倒淌河景区",
+    "level": "3A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "三江源",
+    "level": "非A级",
+    "region": "青海",
+    "location": "玉树州",
+    "highlights": "长江黄河澜沧江源头"
+  },
+  {
+    "name": "翡翠湖",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海西州",
+    "highlights": "大柴旦翡翠湖，免费"
+  },
+  {
+    "name": "卓尔山",
+    "level": "非A级",
+    "region": "青海",
+    "location": "海北州",
+    "highlights": "东方小瑞士"
+  },
+  {
+    "name": "整治关",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "月开馆",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "5A级",
+    "level": null,
+    "region": "青海",
+    "location": "**4家**（青海湖、塔尔寺、互助土族故土园、阿咪东索）",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "4A级",
+    "level": null,
+    "region": "青海",
+    "location": "29家",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "3A级",
+    "level": null,
+    "region": "青海",
+    "location": "83家",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "2A级",
+    "level": null,
+    "region": "青海",
+    "location": "18家",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "原子城景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "四道关",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "青海省博物馆",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "石沟寺景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "药草台景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "九寺掌旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "化隆县夏琼寺",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "龙羊峡旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "金银滩景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "坎布拉景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "乌兰县金子海风景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "治多县贡萨寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "玛沁县喇日寺",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "拉加寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "查朗寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "白扎寺旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "官仓峡旅游景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "龙恩寺",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "甘德县直尕儿风景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "甘德县雪山",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "国家森林公园",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "乐都区卯寨景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "果洛A级景区"
+  },
+  {
+    "name": "5A景区占比",
+    "level": null,
+    "region": "青海",
+    "location": "**仅1.4%**",
+    "source": "海北A级景区"
+  },
+  {
+    "name": "西宁市南山旅游风景区",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "泽库县麦秀国家森林公园",
+    "level": null,
+    "region": "青海",
+    "location": "",
+    "source": "玉树A级景区"
+  },
+  {
+    "name": "青海省级旅游景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "青海省旅游景区",
+    "level": "4A",
+    "region": "青海",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "陈斐正躺在沈阳法库南八虎山",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "务院直属干部学校历史陈列馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏万杞园枸杞食品文化馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏百瑞源枸杞博物馆",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "西吉县龙王坝村景区",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search + 固原A级景区"
+  },
+  {
+    "name": "荣成市港西镇人民政府在一海",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "携程小程序关注贺兰山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "华夏河图银川艺术小镇景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏灵武恐龙地质公园景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏枸杞食品文化馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "沃福百瑞枸杞博物馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "华宝枸杞健康体验馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "黄河大峡谷",
+    "level": null,
+    "region": "宁夏",
+    "location": "吴忠市",
+    "source": "宁夏A级景区统计 + 已知数据"
+  },
+  {
+    "name": "只有寥寥几组登山",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "全区公共文化场馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "镇北堡西部影城",
+    "level": "5A",
+    "region": "宁夏",
+    "location": "银川市",
+    "source": "已知数据"
+  },
+  {
+    "name": "六盘山红军长征景区",
+    "level": "3A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "沙湖",
+    "level": "5A",
+    "region": "宁夏",
+    "location": "石嘴山市",
+    "source": "web_search"
+  },
+  {
+    "name": "比起坐落着庐山",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "正在北京东灵山",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "宁夏地质博物馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "伊百盛羊胎素馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏移民博物馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏固原博物馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "彭阳县金鸡坪梯田公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "石嘴山市大武口区奇石山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "青铜峡大坝水利风景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "被誉为贺兰山",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "乘坐游船看湖",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "玉泉国际酒庄景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区 + 银川A级景区"
+  },
+  {
+    "name": "原州区黄土塬牡丹山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏旅游协会景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "享受全区四十多家签约景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "银川鸣翠湖国家湿地公园",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "西夏风情园旅游景区",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "福建嵛山岛",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "山水林田湖",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "贺兰山岩画",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "银川市"
+  },
+  {
+    "name": "腾格里沙漠",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "中卫市",
+    "highlights": "沙漠星空露营"
+  },
+  {
+    "name": "须弥山石窟",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "固原市"
+  },
+  {
+    "name": "一百零八塔",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "吴忠市",
+    "highlights": "中国现存大型古塔群"
+  },
+  {
+    "name": "天山海世界景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "吴忠博物馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "香山湖公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏石嘴山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "平罗天河湾湿地公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "宁夏平罗县拉巴湖沙漠旅游景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "距银川距离",
+    "level": null,
+    "region": "宁夏",
+    "location": "38公里",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "景区总面积",
+    "level": null,
+    "region": "宁夏",
+    "location": "80.10平方公里",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "网上图书馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "网上博物馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "网上美术馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "银川市兴庆区天山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "宁夏六盘山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "在卧龙湖",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search"
+  },
+  {
+    "name": "西夏王陵",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "银川市"
+  },
+  {
+    "name": "沙湖鸟岛",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "石嘴山市",
+    "highlights": "观鸟胜地"
+  },
+  {
+    "name": "中卫高庙",
+    "level": "非A级",
+    "region": "宁夏",
+    "location": "中卫市",
+    "highlights": "三教合一古建筑"
+  },
+  {
+    "name": "宁夏水洞",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "黄沙古渡国家湿地公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "黄河外滩国家湿地公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "银川天山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "银川阅海湾中央商务区水上公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "三维空间景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "盐州古城",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "沙漠活动",
+    "level": null,
+    "region": "宁夏",
+    "location": "滑沙、骑驼",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "水上活动",
+    "level": null,
+    "region": "宁夏",
+    "location": "游泳、垂钓",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "陆地运动",
+    "level": null,
+    "region": "宁夏",
+    "location": "骑马、沙滩排球、足球",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "空中观光",
+    "level": null,
+    "region": "宁夏",
+    "location": "滑翔、旅游飞机空中观光",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "银川市灵武水洞",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "上一篇： [宁夏聚焦“四个精准”推动文化和旅游业恢复发展](./t20220906_935795.htm \"宁夏聚焦“四个精准”推动文化和旅游业恢复发展\")",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "下一篇： [宁夏：文化强区 砥砺阔步](../202208/t20220829_935658.htm \"宁夏：文化强区 砥砺阔步\")",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "",
+    "source": "银川A级景区"
+  },
+  {
+    "name": "福建和湖",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "以结对湖",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "协调相关",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "中卫全域旅游示范市创建的关",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "党政机关",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "沙坡头",
+    "level": "5A",
+    "region": "宁夏",
+    "location": "中卫市",
+    "source": "固原A级景区 + 已知数据"
+  },
+  {
+    "name": "水洞沟",
+    "level": "5A",
+    "region": "宁夏",
+    "location": "银川市",
+    "source": "已知数据"
+  },
+  {
+    "name": "贺兰山",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search + 固原A级景区"
+  },
+  {
+    "name": "六盘山",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "固原市",
+    "source": "web_search"
+  },
+  {
+    "name": "彭阳县博物馆",
+    "level": "3A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search + 固原A级景区"
+  },
+  {
+    "name": "须弥山",
+    "level": "3A",
+    "region": "宁夏",
+    "location": "",
+    "source": "web_search + 固原A级景区"
+  },
+  {
+    "name": "火石寨",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "固原市",
+    "source": "固原A级景区 + 宁夏A级景区统计"
+  },
+  {
+    "name": "黄河楼",
+    "level": "4A",
+    "region": "宁夏",
+    "location": "吴忠市"
+  },
+  {
+    "name": "滚钟口风景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "哈巴湖",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "奇石山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "平罗县庙庙湖",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "星海湖旅游景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区 + 宁夏A级景区统计"
+  },
+  {
+    "name": "老龙潭景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区 + 宁夏A级景区统计"
+  },
+  {
+    "name": "金沙岛景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "寺口子景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "金沙海景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "天都山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "海宝塔景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "宁夏固原市范家峡森林公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "宁夏A级景区统计"
+  },
+  {
+    "name": "宁夏回族自治区石嘴山",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "观鸟塔",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "水族馆",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "石嘴山A级景区"
+  },
+  {
+    "name": "阅海国家湿地公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "大武口区工业遗址公园",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "固原A级景区"
+  },
+  {
+    "name": "宁夏旅游景区",
+    "level": null,
+    "region": "宁夏",
+    "location": "",
+    "source": "中卫A级景区"
+  },
+  {
+    "name": "麦积山石窟",
+    "level": "5A",
+    "region": "甘肃",
+    "location": "天水市"
+  }
+]

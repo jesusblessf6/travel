@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新疆自驾路线 · 休闲10天</title>
+<link rel="stylesheet" href="lib/leaflet.css" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; background: #1a1a2e; color: #eee; }
+  #map { position: absolute; top: 0; left: 0; width: 100%; height: 100vh; z-index: 1; }
+  #sidebar {
+    position: absolute; top: 0; right: 0; width: 360px; height: 100vh; z-index: 2;
+    background: rgba(26,26,46,0.92); backdrop-filter: blur(10px);
+    overflow-y: auto; padding: 16px; border-left: 1px solid rgba(255,255,255,0.1);
+    transition: transform 0.3s;
+  }
+  #sidebar h1 { font-size: 18px; margin-bottom: 4px; color: #64ffda; }
+  #sidebar .subtitle { font-size: 12px; color: #888; margin-bottom: 16px; }
+  .day-card {
+    background: rgba(255,255,255,0.05); border-radius: 10px; padding: 12px;
+    margin-bottom: 8px; cursor: pointer; border-left: 4px solid var(--day-color);
+    transition: background 0.2s;
+  }
+  .day-card:hover { background: rgba(255,255,255,0.12); }
+  .day-card.active { background: rgba(100,255,218,0.15); }
+  .day-card .day-tag { font-size: 11px; font-weight: 700; color: var(--day-color); }
+  .day-card .day-route { font-size: 14px; font-weight: 600; margin: 2px 0; }
+  .day-card .day-detail { font-size: 12px; color: #aaa; line-height: 1.5; }
+  .day-card .day-meta { font-size: 11px; color: #666; margin-top: 4px; }
+  .day-card.rest { border-left-color: #64ffda; background: rgba(100,255,218,0.06); }
+  .legend {
+    position: absolute; bottom: 20px; left: 20px; z-index: 3;
+    background: rgba(26,26,46,0.92); padding: 12px 16px; border-radius: 10px;
+    font-size: 12px; border: 1px solid rgba(255,255,255,0.1);
+  }
+  .legend-item { display: flex; align-items: center; gap: 8px; margin: 3px 0; }
+  .legend-dot { width: 12px; height: 12px; border-radius: 50%; }
+  #toggle-sidebar {
+    position: absolute; top: 10px; right: 370px; z-index: 3;
+    background: rgba(26,26,46,0.9); border: 1px solid rgba(255,255,255,0.2);
+    color: #eee; padding: 6px 10px; border-radius: 6px; cursor: pointer; font-size: 13px;
+  }
+  .leaflet-popup-content-wrapper { background: rgba(26,26,46,0.95); color: #eee; border-radius: 8px; }
+  .leaflet-popup-tip { background: rgba(26,26,46,0.95); }
+  .popup-day { font-size: 11px; font-weight: 700; }
+  .popup-name { font-size: 15px; font-weight: 600; margin: 2px 0; }
+  .popup-note { font-size: 12px; color: #aaa; }
+</style>
+</head>
+<body>
+<div id="map"></div>
+<button id="toggle-sidebar">☰ 行程</button>
+<div id="sidebar">
+  <h1>新疆自驾 · 休闲10天</h1>
+  <div class="subtitle">博乐进喀什出 · 温泉县小众路线 · 约2800km</div>
+  <div id="day-list"></div>
+</div>
+<div class="legend">
+  <div style="font-weight:700; margin-bottom:6px; color:#64ffda;">图例</div>
+  <div class="legend-item"><span class="legend-dot" style="background:#4CAF50"></span> 北疆段 D1-D5</div>
+  <div class="legend-item"><span class="legend-dot" style="background:#FF9800"></span> 穿越段 D6-D8</div>
+  <div class="legend-item"><span class="legend-dot" style="background:#E91E63"></span> 帕米尔 D9-D10</div>
+  <div class="legend-item"><span class="legend-dot" style="background:#64ffda"></span> 休息日 D5</div>
+  <div class="legend-item"><span class="legend-dot" style="background:#fff; border:2px solid #ffd700"></span> 住宿地</div>
+</div>
+
+<script src="lib/leaflet.js"></script>
+<script>
+const days = [
+  {
+    n: 1, color: '#4CAF50', route: '博乐 → 怪石峪 → 温泉县',
+    detail: '怪石峪花岗岩地貌 + 博格达尔圣泉温泉',
+    meta: '100km · 2h · 住温泉县',
+    points: [
+      { lat: 44.852, lng: 82.071, name: '博乐机场', note: '取车出发', star: true },
+      { lat: 44.973, lng: 81.508, name: '怪石峪', note: '亚洲最大花岗岩风蚀地貌，8月几乎没人' },
+      { lat: 44.972, lng: 81.028, name: '温泉县', note: '博格达尔圣泉，成吉思汗册封', star: true },
+    ]
+  },
+  {
+    n: 2, color: '#4CAF50', route: '温泉县深度（夏尔希里+天泉）',
+    detail: '夏尔希里保护区（中哈边境秘境）+ 鄂托克赛尔天泉',
+    meta: '县域内 · 住温泉县',
+    points: [
+      { lat: 45.200, lng: 81.400, name: '夏尔希里保护区', note: '300km²原始森林，一天见不到十个人 ⭐必去' },
+      { lat: 44.850, lng: 80.950, name: '鄂托克赛尔天泉', note: '4A景区，河谷温泉+日落' },
+      { lat: 44.972, lng: 81.028, name: '温泉县', note: '蒙餐：手把肉、奶酒', star: true },
+    ]
+  },
+  {
+    n: 3, color: '#4CAF50', route: '温泉县 → 精河 → 伊宁',
+    detail: '转场日，G30高速经精河到伊宁。下午喀赞其+六星街',
+    meta: '350km · 4h · 住伊宁',
+    points: [
+      { lat: 44.972, lng: 81.028, name: '温泉县', note: '出发' },
+      { lat: 44.603, lng: 82.893, name: '精河', note: '高速中转，午饭' },
+      { lat: 43.913, lng: 81.327, name: '伊宁', note: '喀赞其民俗区+六星街俄罗斯风情', star: true },
+    ]
+  },
+  {
+    n: 4, color: '#4CAF50', route: '伊宁 → G577 → 特克斯 → 琼库什台',
+    detail: 'G577大路不堵 + 八卦城 + 天山腹地哈萨克牧村',
+    meta: '340km · 5h · 住琼库什台',
+    points: [
+      { lat: 43.913, lng: 81.327, name: '伊宁', note: '10点出发，不赶路' },
+      { lat: 43.220, lng: 81.840, name: '特克斯八卦城', note: '世界唯一八卦布局，无红绿灯，午饭' },
+      { lat: 42.950, lng: 82.230, name: '琼库什台', note: '天山小瑞士，乌孙古道起点 ⭐后半程碎石路需四驱', star: true },
+    ]
+  },
+  {
+    n: 5, color: '#64ffda', route: '琼库什台全天休息 ★',
+    detail: '零驾驶！徒步乌孙古道方向 + 骑马 + 发呆 + 看日照金山',
+    meta: '0km · 住琼库什台（第二晚）',
+    rest: true,
+    points: [
+      { lat: 42.950, lng: 82.230, name: '琼库什台', note: '全天不挪车 ⭐徒步·骑马·发呆·喝茶', star: true },
+    ]
+  },
+  {
+    n: 6, color: '#FF9800', route: '琼库什台 → 独库南段 → 库车',
+    detail: '巴音布鲁克→铁力买提达坂→大小龙池→天山大峡谷',
+    meta: '450km · 8-9h · 住库车 · 全程最值',
+    points: [
+      { lat: 42.950, lng: 82.230, name: '琼库什台', note: '7点出发！今天是大日子' },
+      { lat: 43.220, lng: 81.840, name: '特克斯', note: '出山路，加油' },
+      { lat: 43.330, lng: 84.450, name: '那拉提镇', note: '借路通过，10点前过检查站' },
+      { lat: 43.030, lng: 84.150, name: '巴音布鲁克', note: '九曲十八弯，停留30min' },
+      { lat: 42.430, lng: 83.780, name: '铁力买提达坂', note: '海拔3200m，天山分水岭，北疆→南疆' },
+      { lat: 42.380, lng: 83.550, name: '大小龙池', note: '天山深处碧绿高山湖泊，免费' },
+      { lat: 42.180, lng: 83.180, name: '天山神秘大峡谷', note: '红色砂岩峡谷 ⭐下午光线最好' },
+      { lat: 41.727, lng: 82.962, name: '库车', note: '龟兹古国', star: true },
+    ]
+  },
+  {
+    n: 7, color: '#FF9800', route: '库车 → 温宿大峡谷 → 阿克苏',
+    detail: '温宿大峡谷红色丹霞，SUV开进峡谷',
+    meta: '300km · 4-5h · 住阿克苏',
+    points: [
+      { lat: 41.727, lng: 82.962, name: '库车', note: '不赶路，睡够再走' },
+      { lat: 41.550, lng: 80.400, name: '温宿大峡谷', note: '红色丹霞，可开车进谷 ⭐比库车峡谷更广阔人少' },
+      { lat: 41.168, lng: 80.260, name: '阿克苏', note: '苹果之乡', star: true },
+    ]
+  },
+  {
+    n: 8, color: '#FF9800', route: '阿克苏 → 喀什',
+    detail: '赶路 + 办边防证 + 喀什古城初探',
+    meta: '460km · 5-6h · 住喀什',
+    points: [
+      { lat: 41.168, lng: 80.260, name: '阿克苏', note: '9点出发' },
+      { lat: 39.467, lng: 75.989, name: '喀什', note: '办边防证→古城夜景+烤包子 ⭐', star: true },
+    ]
+  },
+  {
+    n: 9, color: '#E91E63', route: '喀什 → 中巴友谊公路 → 塔县 → 盘龙古道',
+    detail: '帕米尔高原：红山谷+白沙湖+慕士塔格峰+600弯古道',
+    meta: '290km+150km · 住塔县',
+    points: [
+      { lat: 39.467, lng: 75.989, name: '喀什', note: '出发进帕米尔' },
+      { lat: 39.000, lng: 75.400, name: '奥依塔克红山谷', note: '路边丹霞，免费' },
+      { lat: 38.750, lng: 74.900, name: '白沙湖', note: '银白沙山+碧蓝湖水' },
+      { lat: 38.440, lng: 75.040, name: '喀拉库勒湖', note: '慕士塔格峰7546m倒映湖中' },
+      { lat: 37.776, lng: 75.232, name: '塔县', note: '海拔3100m', star: true },
+      { lat: 37.870, lng: 75.500, name: '盘龙古道', note: '36km 600+发卡弯 ⭐日落光线好' },
+    ]
+  },
+  {
+    n: 10, color: '#E91E63', route: '塔县 → 石头城日出 → 蓝湖 → 喀什飞返',
+    detail: '石头城千年遗址日出 + 帕米尔蓝宝石 + 飞返',
+    meta: '290km · 5h + 飞返',
+    points: [
+      { lat: 37.776, lng: 75.232, name: '塔县', note: '出发' },
+      { lat: 37.770, lng: 75.220, name: '石头城+金草滩', note: '千年遗址日出 ⭐6点到位' },
+      { lat: 37.800, lng: 75.350, name: '班迪尔蓝湖', note: '蒂芙尼蓝到深蓝 ⭐' },
+      { lat: 39.467, lng: 75.989, name: '喀什', note: '还车飞返 ✈️', star: true },
+    ]
+  },
+];
+
+const map = L.map('map', { zoomControl: true }).setView([41.5, 81.5], 6);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+  attribution: '&copy; OpenStreetMap &copy; CARTO',
+  maxZoom: 18
+}).addTo(map);
+
+const allPoints = [];
+const dayLayers = {};
+
+days.forEach(day => {
+  const group = L.layerGroup();
+  const coords = day.points.map(p => [p.lat, p.lng]);
+
+  if (coords.length > 1) {
+    const line = L.polyline(coords, {
+      color: day.color, weight: 3, opacity: 0.7, dashArray: '8,4'
+    }).addTo(group);
+  }
+
+  day.points.forEach((p, idx) => {
+    const isStar = p.star;
+    const icon = L.divIcon({
+      className: 'custom-marker',
+      html: isStar
+        ? `<div style="width:18px;height:18px;background:${day.color};border:2.5px solid #ffd700;border-radius:50%;box-shadow:0 0 8px ${day.color};"></div>`
+        : `<div style="width:12px;height:12px;background:${day.color};border:1.5px solid rgba(255,255,255,0.5);border-radius:50%;"></div>`,
+      iconSize: isStar ? [18,18] : [12,12],
+      iconAnchor: isStar ? [9,9] : [6,6]
+    });
+    const popup = `<div class="popup-day" style="color:${day.color}">Day ${day.n} · 第${idx+1}站</div>
+      <div class="popup-name">${p.name}</div>
+      <div class="popup-note">${p.note}</div>`;
+    L.marker([p.lat, p.lng], { icon }).bindPopup(popup).addTo(group);
+    allPoints.push([p.lat, p.lng]);
+  });
+
+  group.addTo(map);
+  dayLayers[day.n] = group;
+});
+
+map.fitBounds(allPoints, { padding: [40, 40] });
+
+const listEl = document.getElementById('day-list');
+days.forEach(day => {
+  const card = document.createElement('div');
+  card.className = 'day-card' + (day.rest ? ' rest' : '');
+  card.style.setProperty('--day-color', day.color);
+  card.innerHTML = `
+    <div class="day-tag">DAY ${day.n}${day.rest ? ' · 休息日' : ''}</div>
+    <div class="day-route">${day.route}</div>
+    <div class="day-detail">${day.detail}</div>
+    <div class="day-meta">${day.meta}</div>
+  `;
+  card.onclick = () => {
+    document.querySelectorAll('.day-card').forEach(c => c.classList.remove('active'));
+    card.classList.add('active');
+    const pts = day.points;
+    const bounds = L.latLngBounds(pts.map(p => [p.lat, p.lng]));
+    map.flyToBounds(bounds, { padding: [50, 50], duration: 1.5 });
+    setTimeout(() => {
+      const markers = [];
+      dayLayers[day.n].eachLayer(l => { if (l instanceof L.Marker) markers.push(l); });
+      if (markers[0]) markers[0].openPopup();
+    }, 1600);
+  };
+  listEl.appendChild(card);
+});
+
+let sidebarOpen = true;
+document.getElementById('toggle-sidebar').onclick = () => {
+  sidebarOpen = !sidebarOpen;
+  document.getElementById('sidebar').style.transform = sidebarOpen ? '' : 'translateX(100%)';
+  document.getElementById('toggle-sidebar').style.right = sidebarOpen ? '370px' : '10px';
+};
+</script>
+</body>
+</html>
