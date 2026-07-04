@@ -1,0 +1,31 @@
+{
+  "approved": false,
+  "final_commit": "7dc3dbd200622194241fb85ba213103a6068f4d5",
+  "total_cost": 0.0,
+  "tokens": {
+    "developer": {
+      "input": 0,
+      "output": 0
+    },
+    "reviewer": {
+      "input": 0,
+      "output": 0
+    },
+    "total_input": 0,
+    "total_output": 0,
+    "total": 0
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "dev_output": "",
+      "dev_success": false,
+      "review_output": "",
+      "review_success": false,
+      "approved": false,
+      "issues": [],
+      "summary": "",
+      "timestamp": "2026-07-04T23:40:38.133532"
+    }
+  ]
+}
