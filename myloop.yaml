@@ -1,0 +1,29 @@
+# myloop 配置
+# 开发 Agent
+developer:
+  type: claude-code
+  binary: claude
+  allowed_tools: edit,write,read,bash
+  timeout: 600
+
+# 审查 Agent（二选一）
+# reviewer:
+#   type: glm-reviewer
+#   base_url: https://ark.cn-beijing.volces.com/api/plan/v3
+#   # API key 从环境变量 ARK_CODING_API_KEY 读取，勿写在此处（不支持 ${VAR} 展开）
+#   model: glm-5.2
+#   timeout: 120
+
+# 使用 Minimax M3 做审查
+reviewer:
+  type: minimax-reviewer
+  base_url: https://api.minimaxi.com/v1
+  # API key 从环境变量 MINIMAX_API_KEY 读取，勿写在此处
+  model: MiniMax-M3
+  timeout: 120
+
+# 循环设置
+max_rounds: 3            # 0 = 不限轮数，直到两个模型达成一致才停
+safety_cap: 50           # 不限模式下的安全上限，防止不收敛时无限烧钱
+consensus: no_blocking   # no_blocking=无 high/medium 即结束；approved=必须零问题
+auto_commit: true
